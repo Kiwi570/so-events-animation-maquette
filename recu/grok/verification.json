@@ -1,0 +1,215 @@
+{
+  "date": "2026-11-30T13:18:56.818Z",
+  "plan": "/home/claude/so-events-animation-maquette/_suivi/plan-images.json",
+  "attendus": 10,
+  "recus": 10,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "mariages-salle.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "mariages-salle-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "appel-facettes.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The dark wall of a reception room at night covered with small sharp light specks from a turning mirror ball, in magenta, cyan and white, deep shadow, abstract and calm, large empty dark area in the centre. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "page-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "An empty parquet dance floor after the party, a mirror ball hanging still, scattered confetti and a forgotten balloon, chairs pushed back around white tables, one soft magenta uplight left on, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/mariages-salle",
+      "attendu": "mariages-salle.png",
+      "fichier": "mariages-salle.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/mariages-salle",
+      "mobile": true,
+      "attendu": "mariages-salle-mobile.png",
+      "fichier": "mariages-salle-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/ouverture-prestations",
+      "attendu": "ouverture-prestations.png",
+      "fichier": "ouverture-prestations.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/presta-decoration",
+      "attendu": "presta-decoration.png",
+      "fichier": "presta-decoration.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/presta-bar",
+      "attendu": "presta-bar.png",
+      "fichier": "presta-bar.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/presta-concert",
+      "attendu": "presta-concert.png",
+      "fichier": "presta-concert.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/location-materiel",
+      "attendu": "location-materiel.png",
+      "fichier": "location-materiel.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/mariages-details",
+      "attendu": "mariages-details.png",
+      "fichier": "mariages-details.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/appel-facettes",
+      "attendu": "appel-facettes.png",
+      "fichier": "appel-facettes.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The dark wall of a reception room at night covered with small sharp light specks from a turning mirror ball, in magenta, cyan and white, deep shadow, abstract and calm, large empty dark area in the centre. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.png",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "An empty parquet dance floor after the party, a mirror ball hanging still, scattered confetti and a forgotten balloon, chairs pushed back around white tables, one soft magenta uplight left on, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

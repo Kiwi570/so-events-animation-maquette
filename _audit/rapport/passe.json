@@ -1,16 +1,13 @@
 {
- "id": "20261126-144902-complet-cible-partiel",
- "date": "2026-11-26T14:50:17.231Z",
- "niveau": "complet",
- "pages": "/",
- "etapes": [
-  "fichiers",
-  "mesures"
- ],
- "version": "1",
+ "id": "20261130-131957-standard-cible",
+ "date": "2026-11-30T13:32:56.948Z",
+ "niveau": "standard",
+ "pages": "/,/prestations,/mariages,/404",
+ "etapes": "toutes",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 5,
- "nonLances": 0,
+ "aRegarder": 30,
+ "nonLances": 1,
  "manquants": 0,
  "statut": "complet"
 }

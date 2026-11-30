@@ -22,7 +22,7 @@ Pages du site actuel non reprises en v1 (disponibles en v2) : Présentation (rep
 - Politique de confidentialité : à compléter (formulaires de devis et de playlist).
 - Hébergeur : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (adresse vérifiée le 26 novembre 2026 dans les conditions publiées par Vercel).
 - Assurance : RC Pro MMA Entreprise (affichée telle que sur le site actuel, à confirmer).
-- Crédits des illustrations générées : chaque image marquée « Illustration générée » a été créée par IA (Grok) ; la mention reste sur le site final.
+- Crédits des illustrations générées : huit images marquées « Illustration générée » ont été créées par IA (Grok) : « Votre mariage », ouverture de Prestations, Décoration de salle, Bar, Concert, location de matériel, détail de table (Mariages), 404. La mention reste sur le site final.
 
 Retiré ou remplacé faute d'information :
 - Tarifs : aucun prix sur le site actuel ; « Tarifs sur devis » partout (Prestations, packs de location).

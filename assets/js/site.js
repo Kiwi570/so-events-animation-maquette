@@ -2,8 +2,8 @@
    Le socle gère l'ouverture, le voile, l'en-tête, le menu, les boucles, les mesures et la bibliothèque d'effets.
    Effets du plan (data-effet) : allumage, facettes, nuancier, egaliseur, deroule, playlist,
    ouverture-prestations, ouverture-mariages, ouverture-realisations, ouverture-contact. */
-import { demarrer, boucle, versObjet, partir, quand } from './socle/index.js?v=1';
-import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=1';
+import { demarrer, boucle, versObjet, partir, quand } from './socle/index.js?v=2';
+import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;

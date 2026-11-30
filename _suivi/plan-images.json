@@ -250,8 +250,8 @@
  },
  {
   "nom": "grok/mariages-salle",
-  "source": "../recu/grok/mariages-salle.png",
-  "source_mobile": "../recu/grok/mariages-salle-mobile.png",
+  "source": "../recu/grok/mariages-salle.jpg",
+  "source_mobile": "../recu/grok/mariages-salle-mobile.jpg",
   "role": "section-fond",
   "page": "Accueil",
   "emplacement": "Image qui s'ouvre en plein écran : « Votre mariage »",
@@ -264,7 +264,7 @@
  },
  {
   "nom": "grok/ouverture-prestations",
-  "source": "../recu/grok/ouverture-prestations.png",
+  "source": "../recu/grok/ouverture-prestations.jpg",
   "role": "ouverture",
   "page": "Prestations",
   "emplacement": "Ouverture scindée : texte à gauche, image à droite",
@@ -277,7 +277,7 @@
  },
  {
   "nom": "grok/presta-decoration",
-  "source": "../recu/grok/presta-decoration.png",
+  "source": "../recu/grok/presta-decoration.jpg",
   "role": "carte-service",
   "page": "Accueil, Prestations",
   "emplacement": "Carte « Décoration de salle »",
@@ -289,7 +289,7 @@
  },
  {
   "nom": "grok/presta-bar",
-  "source": "../recu/grok/presta-bar.png",
+  "source": "../recu/grok/presta-bar.jpg",
   "role": "carte-service",
   "page": "Accueil, Prestations",
   "emplacement": "Carte « Prestation Bar »",
@@ -301,7 +301,7 @@
  },
  {
   "nom": "grok/presta-concert",
-  "source": "../recu/grok/presta-concert.png",
+  "source": "../recu/grok/presta-concert.jpg",
   "role": "carte-service",
   "page": "Accueil, Prestations",
   "emplacement": "Carte « Prestation Concert »",
@@ -313,7 +313,7 @@
  },
  {
   "nom": "grok/location-materiel",
-  "source": "../recu/grok/location-materiel.png",
+  "source": "../recu/grok/location-materiel.jpg",
   "role": "carte-service",
   "page": "Prestations",
   "emplacement": "Section location de packs",
@@ -325,7 +325,7 @@
  },
  {
   "nom": "grok/mariages-details",
-  "source": "../recu/grok/mariages-details.png",
+  "source": "../recu/grok/mariages-details.jpg",
   "role": "galerie",
   "page": "Mariages",
   "emplacement": "Section accompagnement (wedding planner)",
@@ -337,22 +337,8 @@
   "consigne_scene": "Detail of a wedding table: white linen, a folded napkin, crystal coupes, a small bouquet of white roses and eucalyptus, a lit candle, blurred magenta and cyan lights in the background, nobody."
  },
  {
-  "nom": "grok/appel-facettes",
-  "source": "../recu/grok/appel-facettes.png",
-  "role": "section-fond",
-  "page": "Toutes les pages",
-  "emplacement": "Fond de l'appel final de nuit",
-  "ratio": "16:9",
-  "mobile": "9:16",
-  "priorite": "Conseillée",
-  "beaute": 4,
-  "alt": "",
-  "gabarit": "texture",
-  "consigne_scene": "The dark wall of a reception room at night covered with small sharp light specks from a turning mirror ball, in magenta, cyan and white, deep shadow, abstract and calm, large empty dark area in the centre."
- },
- {
   "nom": "grok/page-404",
-  "source": "../recu/grok/page-404.png",
+  "source": "../recu/grok/page-404.jpg",
   "role": "404",
   "page": "404",
   "emplacement": "Ouverture de la page introuvable",

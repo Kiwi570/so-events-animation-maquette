@@ -1166,5 +1166,591 @@
       "ouverture-mariages-mobile-1080.webp": 237064
     },
     "media": "c.media({ nom: 'ouverture-mariages', alt: \"Pyramide de coupes de champagne éclairée en cyan devant la cabine DJ, à la Ferme des Jallots\", cadrage: '42% 50%', cadrageMobile: '51% 59%', sizes: '100vw', priorite: true })"
+  },
+  "grok/mariages-salle": {
+    "nom": "grok/mariages-salle",
+    "source": "../recu/grok/mariages-salle.jpg",
+    "role": "section-fond",
+    "alt": "Salle de réception dressée pour un mariage, murs éclairés en magenta et cyan, boule à facettes au-dessus de la piste",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "421aa036eb881f00",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 53%"
+    },
+    "cadrage": "49% 63%",
+    "sujet": {
+      "x": 3.1,
+      "y": 33.3,
+      "l": 96.9,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/mariages-salle-640.webp",
+      "grok/mariages-salle-1280.webp",
+      "grok/mariages-salle-1920.webp",
+      "grok/mariages-salle-2560.webp",
+      "grok/mariages-salle-mobile-640.webp",
+      "grok/mariages-salle-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/mariages-salle-640.webp": 19070,
+      "grok/mariages-salle-1280.webp": 50734,
+      "grok/mariages-salle-1920.webp": 81424,
+      "grok/mariages-salle-2560.webp": 115500,
+      "grok/mariages-salle-mobile-640.webp": 38216,
+      "grok/mariages-salle-mobile-1080.webp": 88508
+    },
+    "media": "c.media({ nom: 'grok/mariages-salle', alt: \"Salle de réception dressée pour un mariage, murs éclairés en magenta et cyan, boule à facettes au-dessus de la piste\", cadrage: '49% 63%', cadrageMobile: '48% 53%', sizes: '100vw' })"
+  },
+  "grok/ouverture-prestations": {
+    "nom": "grok/ouverture-prestations",
+    "source": "../recu/grok/ouverture-prestations.jpg",
+    "role": "ouverture",
+    "alt": "Cabine DJ à façade blanche éclairée de l'intérieur, enceintes sur pieds, salle en magenta",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8655acfb09b68a07",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "48% 50%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0.3,
+      "l": 95.5,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 304,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,45 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/ouverture-prestations-640.webp",
+      "grok/ouverture-prestations-1280.webp",
+      "grok/ouverture-prestations-1920.webp",
+      "grok/ouverture-prestations-mobile-640.webp",
+      "grok/ouverture-prestations-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/ouverture-prestations-640.webp": 22112,
+      "grok/ouverture-prestations-1280.webp": 65398,
+      "grok/ouverture-prestations-1920.webp": 122176,
+      "grok/ouverture-prestations-mobile-640.webp": 22428,
+      "grok/ouverture-prestations-mobile-1080.webp": 50134
+    },
+    "media": "c.media({ nom: 'grok/ouverture-prestations', alt: \"Cabine DJ à façade blanche éclairée de l'intérieur, enceintes sur pieds, salle en magenta\", cadrage: '48% 50%', cadrageMobile: '48% 50%', sizes: '100vw', priorite: true })"
+  },
+  "grok/presta-decoration": {
+    "nom": "grok/presta-decoration",
+    "source": "../recu/grok/presta-decoration.jpg",
+    "role": "carte-service",
+    "alt": "Table d'honneur dressée de blanc, fleurs et bougies, tentures éclairées en magenta",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "0cf81507e272d9c5",
+    "ratio": "3:2",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "52% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/presta-decoration-1168.webp"
+    ],
+    "poids": {
+      "grok/presta-decoration-1168.webp": 96386
+    },
+    "media": "c.media({ nom: 'grok/presta-decoration', alt: \"Table d'honneur dressée de blanc, fleurs et bougies, tentures éclairées en magenta\", cadrage: '52% 56%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/presta-bar": {
+    "nom": "grok/presta-bar",
+    "source": "../recu/grok/presta-bar.jpg",
+    "role": "carte-service",
+    "alt": "Bar de réception éclairé en cyan, rangées de coupes de champagne",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b19bd7e92fd20c8b",
+    "ratio": "3:2",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "54% 66%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.5,
+      "l": 78.1,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/presta-bar-1168.webp"
+    ],
+    "poids": {
+      "grok/presta-bar-1168.webp": 47346
+    },
+    "media": "c.media({ nom: 'grok/presta-bar', alt: \"Bar de réception éclairé en cyan, rangées de coupes de champagne\", cadrage: '54% 66%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/presta-concert": {
+    "nom": "grok/presta-concert",
+    "source": "../recu/grok/presta-concert.jpg",
+    "role": "carte-service",
+    "alt": "Petit groupe en contre-jour sur une estrade de salle de réception",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5803a85d2d49ab7a",
+    "ratio": "3:2",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 3.1,
+      "y": 27.3,
+      "l": 96.9,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/presta-concert-1168.webp"
+    ],
+    "poids": {
+      "grok/presta-concert-1168.webp": 41976
+    },
+    "media": "c.media({ nom: 'grok/presta-concert', alt: \"Petit groupe en contre-jour sur une estrade de salle de réception\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/location-materiel": {
+    "nom": "grok/location-materiel",
+    "source": "../recu/grok/location-materiel.jpg",
+    "role": "carte-service",
+    "alt": "Enceintes sur pieds, barres de LED et flight cases installés dans une salle vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5b32122d8deb57f2",
+    "ratio": "3:2",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "35% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 96.9,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/location-materiel-1168.webp"
+    ],
+    "poids": {
+      "grok/location-materiel-1168.webp": 50708
+    },
+    "media": "c.media({ nom: 'grok/location-materiel', alt: \"Enceintes sur pieds, barres de LED et flight cases installés dans une salle vide\", cadrage: '35% 56%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/mariages-details": {
+    "nom": "grok/mariages-details",
+    "source": "../recu/grok/mariages-details.jpg",
+    "role": "galerie",
+    "alt": "Détail d'une table de mariage : coupes, roses blanches et bougie, lumières magenta floues",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f68101fd7a0d07be",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "57% 58%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 61,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,21 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/mariages-details-1024.webp",
+      "grok/mariages-details-1168.webp",
+      "grok/mariages-details-1600.webp"
+    ],
+    "poids": {
+      "grok/mariages-details-1024.webp": 61616,
+      "grok/mariages-details-1168.webp": 73960,
+      "grok/mariages-details-1600.webp": 106860
+    },
+    "media": "c.media({ nom: 'grok/mariages-details', alt: \"Détail d'une table de mariage : coupes, roses blanches et bougie, lumières magenta floues\", cadrage: '57% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "../recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "Piste de danse vide après la fête, boule à facettes immobile et confettis",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4204ad62784c65f8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "52% 52%",
+    "sujet": {
+      "x": 9.4,
+      "y": 33.3,
+      "l": 78.1,
+      "h": 38.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.87,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 17154,
+      "grok/page-404-1280.webp": 48572,
+      "grok/page-404-1920.webp": 81752,
+      "grok/page-404-mobile-640.webp": 37118
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Piste de danse vide après la fête, boule à facettes immobile et confettis\", cadrage: '52% 52%', cadrageMobile: '50% 52%', sizes: '100vw', ratio: '16 / 9' })"
   }
 }
