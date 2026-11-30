@@ -1,0 +1,182 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo.png) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-accueil-1280.webp",
+      "poids": 129676,
+      "sujet": {
+        "x": 600,
+        "y": 35,
+        "l": 600,
+        "h": 595
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "piste-jallots-1400.webp",
+      "poids": 67890,
+      "sujet": {
+        "x": 600,
+        "y": 104,
+        "l": 600,
+        "h": 526
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "mariages",
+      "langue": "fr",
+      "fichier": "assets/partage/mariages-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-mariages-1280.webp",
+      "poids": 118060,
+      "sujet": {
+        "x": 600,
+        "y": 31,
+        "l": 600,
+        "h": 599
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "prestations",
+      "langue": "fr",
+      "fichier": "assets/partage/prestations-fr.jpg",
+      "gabarit": "droite",
+      "image": "cabine-dj-1400.webp",
+      "poids": 68546,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 626
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "realisations",
+      "langue": "fr",
+      "fichier": "assets/partage/realisations-fr.jpg",
+      "gabarit": "droite",
+      "image": "salle-bleue-1500.webp",
+      "poids": 83455,
+      "sujet": {
+        "x": 600,
+        "y": 166,
+        "l": 600,
+        "h": 435
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

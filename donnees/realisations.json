@@ -1,0 +1,13 @@
+[
+  { "cle": "pyramide", "image": "ouverture-mariages", "titre": "Mariage à la Ferme des Jallots", "categorie": "mariages", "cadrage": "40% 45%" },
+  { "cle": "grande-salle", "image": "grande-salle", "titre": "Mariage en grande salle", "categorie": "mariages", "cadrage": "50% 50%" },
+  { "cle": "ferme-jallots", "image": "piste-jallots", "titre": "La piste de la Ferme des Jallots", "categorie": "mariages", "cadrage": "50% 45%" },
+  { "cle": "cabine", "image": "cabine-dj", "titre": "La cabine DJ en place", "categorie": "soirees", "cadrage": "50% 45%" },
+  { "cle": "nouvel-an", "image": "nouvel-an", "titre": "Soirée du Nouvel An", "categorie": "soirees", "cadrage": "50% 35%" },
+  { "cle": "saint-valentin", "image": "salle-rouge", "titre": "Saint-Valentin à Blanche de Castille", "categorie": "soirees", "cadrage": "50% 50%" },
+  { "cle": "karaoke", "image": "salle-magenta", "titre": "Soirée karaoké à Blanche de Castille", "categorie": "soirees", "cadrage": "50% 50%" },
+  { "cle": "piste", "image": "piste-soiree", "titre": "Soirée dansante", "categorie": "soirees", "cadrage": "50% 50%" },
+  { "cle": "photobooth", "image": "photobooth", "titre": "Le photobooth", "categorie": "soirees", "cadrage": "45% 50%" },
+  { "cle": "salon", "image": "salon-dj", "titre": "Stand au salon du mariage", "categorie": "entreprises", "cadrage": "50% 50%" },
+  { "cle": "voeux", "image": "voeux-maire", "titre": "Vœux du maire", "categorie": "entreprises", "cadrage": "50% 50%" }
+]

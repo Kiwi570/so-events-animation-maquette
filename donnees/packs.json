@@ -1,0 +1,6 @@
+[
+  { "cle": "sono", "titre": "Pack Sono", "texte": "Pour sonoriser une soirée, un discours ou un concert, en intérieur comme en extérieur.", "icone": "enceinte" },
+  { "cle": "eclairages", "titre": "Pack Éclairages", "texte": "Pour mettre une salle ou une scène en lumière.", "icone": "projecteur" },
+  { "cle": "dj", "titre": "Pack DJ", "texte": "Pour animer une soirée privée avec votre propre musique.", "icone": "platine" },
+  { "cle": "carte", "titre": "Pack à la carte", "texte": "Vous choisissez le matériel, on le prépare.", "icone": "carte" }
+]

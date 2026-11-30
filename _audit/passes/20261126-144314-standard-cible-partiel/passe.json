@@ -1,0 +1,18 @@
+{
+ "id": "20261126-144314-standard-cible-partiel",
+ "date": "2026-11-26T14:48:00.134Z",
+ "niveau": "standard",
+ "pages": "/prestations,/404,/mariages",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

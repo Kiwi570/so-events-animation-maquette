@@ -1,0 +1,262 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures. Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin.",
+ "activite": [
+  "spectacle"
+ ],
+ "metier": "DJ animation mariage sonorisation",
+ "besoin": [
+  "devis"
+ ],
+ "ton": [
+  "énergique"
+ ],
+ "univers": [
+  "nocturne"
+ ],
+ "ambiance": [],
+ "concept": [],
+ "depot": "so-events-animation-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "les-plus-hautes-eaux-maquette",
+   "client": "compagnie de théâtre gestuel et clown pour tous publics, tournée dans le Grand Ouest",
+   "metier": "compagnie de théâtre",
+   "pourquoi": "Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.",
+   "proche": [
+    "même activité",
+    "ambiance nocturne"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/haut",
+     "note_section": 5,
+     "titre": "Héros sous la montée des eaux",
+     "capture": "medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "activité proche",
+    "besoin devis",
+    "ambiance énergique"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "tiki-cassis-maquette",
+   "client": "balades et privatisations en bateau traditionnel dans les calanques, au départ du port de Cassis",
+   "metier": "balades en bateau",
+   "pourquoi": "Balades en bateau : bleus de la mer, Instrument Serif italique, photos du pays.",
+   "proche": [
+    "besoin devis"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://tiki-cassis-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "tiki-cassis-maquette/hero",
+     "note_section": 5,
+     "titre": "Héros vidéo des calanques",
+     "capture": "medias/tiki-cassis-maquette/hero-p1440.jpg",
+     "video": "medias/tiki-cassis-maquette/hero-p720.mp4",
+     "fiche": "sections/tiki-cassis-maquette/hero.json",
+     "en_ligne": "https://tiki-cassis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "tiki-cassis-maquette/parcours",
+     "note_section": 5,
+     "titre": "Carte de navigation chronométrée",
+     "capture": "medias/tiki-cassis-maquette/parcours-p1440.jpg",
+     "video": "medias/tiki-cassis-maquette/parcours-p720.mp4",
+     "fiche": "sections/tiki-cassis-maquette/parcours.json",
+     "en_ligne": "https://tiki-cassis-maquette.vercel.app"
+    },
+    {
+     "page": "formules",
+     "role": "ouverture",
+     "id": "tiki-cassis-maquette/formules-phero",
+     "note_section": 3,
+     "titre": "Tête des formules",
+     "capture": "medias/tiki-cassis-maquette/formules-phero-p1440.jpg",
+     "video": null,
+     "fiche": "sections/tiki-cassis-maquette/formules-phero.json",
+     "en_ligne": "https://tiki-cassis-maquette.vercel.app/formules"
+    },
+    {
+     "page": "contact",
+     "role": "équipe",
+     "id": "tiki-cassis-maquette/contact-s",
+     "note_section": 3,
+     "titre": "Tête de la page contact",
+     "capture": "medias/tiki-cassis-maquette/contact-s-p1440.jpg",
+     "video": null,
+     "fiche": "sections/tiki-cassis-maquette/contact-s.json",
+     "en_ligne": "https://tiki-cassis-maquette.vercel.app/contact"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "cirenza-maquette",
+   "client": "artiste peintre à La Clusaz (encaustique, huile, aquarelle), ancienne chercheuse sur les glaciers, et son lieu l'Espace Créa-Tea-Vité : galerie, salon de thé, cours, retraites et boutique",
+   "metier": "artiste peintre",
+   "pourquoi": "Peintre : éditorial clair, ambre de cire, une maison à deux côtés, salles d'œuvres.",
+   "proche": [
+    "activité proche",
+    "besoin devis"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 81,
+   "en_ligne": "https://cirenza-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "cirenza-maquette/ouverture",
+     "note_section": 3,
+     "titre": "LisaLisa CirenzaCirenza",
+     "capture": "medias/cirenza-maquette/ouverture-p1440.jpg",
+     "video": null,
+     "fiche": "sections/cirenza-maquette/ouverture.json",
+     "en_ligne": "https://cirenza-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "cirenza-maquette/geologie",
+     "note_section": 4,
+     "titre": "The Geology of the InvisibleThe Geology of the Invisible",
+     "capture": "medias/cirenza-maquette/geologie-p1440.jpg",
+     "video": "medias/cirenza-maquette/geologie-p720.mp4",
+     "fiche": "sections/cirenza-maquette/geologie.json",
+     "en_ligne": "https://cirenza-maquette.vercel.app"
+    },
+    {
+     "page": "artist",
+     "role": "ouverture",
+     "id": "cirenza-maquette/artist-bandeau",
+     "note_section": 3,
+     "titre": "Lisa CirenzaLisa Cirenza",
+     "capture": "medias/cirenza-maquette/artist-bandeau-p1440.jpg",
+     "video": null,
+     "fiche": "sections/cirenza-maquette/artist-bandeau.json",
+     "en_ligne": "https://cirenza-maquette.vercel.app/artist"
+    },
+    {
+     "page": "available-works",
+     "role": "produits",
+     "id": "cirenza-maquette/available-works-atelier",
+     "note_section": 4,
+     "titre": "The atelier counter",
+     "capture": "medias/cirenza-maquette/available-works-atelier-p1440.jpg",
+     "video": null,
+     "fiche": "sections/cirenza-maquette/available-works-atelier.json",
+     "en_ligne": "https://cirenza-maquette.vercel.app/available-works"
+    }
+   ]
+  }
+ ]
+}

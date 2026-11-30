@@ -1,0 +1,316 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Vérifier ma date",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : formulaires simulés, rien n'est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "DJ · Son · Lumière",
+    "logoLien": "SO Events Animation, accueil",
+    "nousJoindre": "Nous joindre",
+    "suivre": "Suivre sur Facebook",
+    "facebook": "Facebook (nouvel onglet)",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "legal": "SIRET 819 863 812 00015 · APE 9329Z · RCS Évry · RC Pro MMA Entreprise",
+    "basee": "Basés à Dourdan, en Essonne",
+    "emailLibelle": "E-mail",
+    "telLibelle": "Téléphone",
+    "devisSurDevis": "Tarifs sur devis"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "SO Events Animation : DJ, son et lumière pour vos soirées en Essonne",
+      "description": "DJ, sonorisation, mise en lumière, décoration et photobooth pour les mariages, soirées privées, entreprises et collectivités, depuis Dourdan (91).",
+      "nav": "Accueil",
+      "partageAlt": "SO Events Animation : pyramide de coupes de champagne éclairée en cyan et magenta",
+      "accroche": "De la première coupe au dernier slow"
+    },
+    "prestations": {
+      "titre": "Prestations : DJ, sonorisation, lumière, photobooth · SO Events Animation",
+      "description": "Huit prestations pour vos soirées et la location de packs son, lumière et DJ. Tarifs sur devis.",
+      "nav": "Prestations",
+      "partageAlt": "Les prestations de SO Events Animation",
+      "accroche": "Le son, la lumière, et la fête autour"
+    },
+    "mariages": {
+      "titre": "Mariages : DJ et mise en lumière · SO Events Animation",
+      "description": "Une wedding planner certifiée, un DJ et un technicien son et lumière pour votre mariage en Essonne et dans les Yvelines.",
+      "nav": "Mariages",
+      "partageAlt": "Mariages avec SO Events Animation",
+      "accroche": "Le plus beau soir, en musique"
+    },
+    "realisations": {
+      "titre": "Réalisations et partenaires · SO Events Animation",
+      "description": "Mariages, soirées, salons et vœux du maire : nos soirées en photos, et nos partenaires en Essonne et alentour.",
+      "nav": "Réalisations",
+      "partageAlt": "Réalisations de SO Events Animation",
+      "accroche": "Nos soirées, en lumière"
+    },
+    "contact": {
+      "titre": "Contact et devis · SO Events Animation",
+      "description": "Appelez le 06 33 35 65 45 ou faites votre demande de devis en quatre étapes.",
+      "nav": "Contact",
+      "partageAlt": "Contacter SO Events Animation",
+      "accroche": "Parlons de votre date"
+    },
+    "404": {
+      "titre": "Page introuvable · SO Events Animation",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "La piste est vide"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "DJ · Sonorisation · Mise en lumière",
+      "titre1": "De la première coupe",
+      "titre2a": "au",
+      "titre2b": "dernier slow",
+      "texte": "Mariages, anniversaires, soirées d'entreprise et vœux du maire : SO Events Animation met vos soirées en musique et en lumière, en Essonne et dans les Yvelines, depuis plus de 15 ans.",
+      "action": "Vérifier ma date",
+      "secondaire": "Voir les prestations",
+      "info": "Basés à Dourdan (91)",
+      "boule": "Boule à facettes"
+    },
+    "pourqui": {
+      "titre1": "Une soirée réussie,",
+      "titre2": "quel que soit le public",
+      "particuliers": "Particuliers",
+      "particuliersTexte": "Mariages, anniversaires, soirées dansantes et soirées à thèmes : la piste se remplit, du vin d'honneur à la dernière chanson.",
+      "entreprises": "Entreprises",
+      "entreprisesTexte": "Soirées d'entreprise et salons : sonorisation, DJ et mise en lumière de vos espaces.",
+      "collectivites": "Collectivités",
+      "collectivitesTexte": "Vœux du maire, cérémonies et soirées de la commune : un son clair pour les discours, puis une vraie piste de danse.",
+      "plusDe": "plus de",
+      "ans": "ans de soirées",
+      "metiers": "métiers réunis",
+      "prestations": "prestations"
+    },
+    "prestations": {
+      "surtitre": "Prestations",
+      "titre1": "Huit façons",
+      "titre2": "de faire la fête",
+      "texte": "Du DJ seul pour une petite salle au mariage complet dans une grande structure, chaque prestation se compose selon votre soirée. Tarifs sur devis.",
+      "voir": "Voir le détail",
+      "tout": "Toutes les prestations"
+    },
+    "mariage": {
+      "mot1": "Votre",
+      "mot2": "mariage",
+      "titre": "Mariages chics dans des sites de prestige",
+      "texte": "Une wedding planner certifiée, un DJ, un technicien son et lumière : toute l'équipe s'occupe de votre soirée, de la décoration à la dernière chanson.",
+      "action": "Préparer mon mariage"
+    },
+    "nuancier": {
+      "surtitre": "Mise en lumière",
+      "titre1": "Une même salle,",
+      "titre2": "trois soirées",
+      "texte": "Blanche de Castille, à Dourdan : des projecteurs posés au pied des murs suffisent à changer toute l'ambiance d'une salle, sans toucher à sa décoration.",
+      "aide": "Faites défiler, ou choisissez une couleur.",
+      "groupe": "Couleur de la salle"
+    },
+    "equipe": {
+      "surtitre": "L'équipe",
+      "titre1": "Quatre métiers,",
+      "titre2": "une seule équipe",
+      "texte": "Plus de 15 ans de soirées, et une équipe qui couvre tout ce qu'une fête demande.",
+      "legende": "Le stand SO Events au salon du mariage.",
+      "live": "Et quand vous voulez du live, nous faisons venir des formations musicales.",
+      "styles": "Variété · Musette · Blues · Pop-rock ·",
+      "stylesTitre": "Styles des formations musicales partenaires"
+    },
+    "lieux": {
+      "surtitre": "Partenaires",
+      "titre1": "Un réseau de lieux",
+      "titre2": "et de prestataires",
+      "texte": "Lieux de réception, traiteur, photographes et fleuriste : SO Events Animation travaille avec des partenaires en Essonne, dans les Yvelines et alentour.",
+      "plan": "Plan schématique, distances à vol d'oiseau depuis Dourdan.",
+      "planAlt": "Plan schématique des partenaires autour de Dourdan",
+      "paris": "Paris",
+      "dourdan": "Dourdan",
+      "km": "{n} km",
+      "tous": "Voir les partenaires"
+    }
+  },
+  "appel": {
+    "titre1": "Votre date",
+    "titre2": "est-elle libre ?",
+    "texte": "Dites-nous la date, le lieu et le nombre d'invités : nous revenons vers vous avec une proposition.",
+    "date": "Date de votre soirée",
+    "action": "Vérifier ma date",
+    "ou": "Ou appelez le",
+    "note": "Le choix de la date vous mène à la demande de devis, déjà remplie."
+  },
+  "prestations": {
+    "surtitre": "Prestations · Tarifs sur devis",
+    "titre1": "Le son, la lumière,",
+    "titre2": "et la fête autour",
+    "texte": "DJ, sonorisation, mise en lumière, décoration, photobooth, bar et concert : choisissez une prestation, ou composez la vôtre.",
+    "action": "Demander un devis",
+    "info": "Huit prestations, et des packs à louer",
+    "sommaire": "Aller à une prestation",
+    "devis": "Un devis pour cette prestation",
+    "location": {
+      "surtitre": "Location",
+      "titre1": "Location de matériel,",
+      "titre2": "clés en main",
+      "texte": "Envie de vous en occuper vous-même ? SO Events loue aussi son matériel en packs : soirée privée, concert, sonorisation intérieure ou extérieure, mise en lumière d'un événement.",
+      "zilok": "Le parc locatif est géré en partenariat avec Zilok.fr. Composition et tarifs des packs sur demande.",
+      "action": "Demander un pack"
+    }
+  },
+  "mariages": {
+    "surtitre": "Mariages · Essonne et Yvelines",
+    "titre1": "Le plus beau soir,",
+    "titre2": "en musique",
+    "texte": "Du vin d'honneur au dernier slow, une équipe qui connaît les mariages : DJ, son, lumière, décoration.",
+    "action": "Préparer mon mariage",
+    "info": "Une wedding planner certifiée dans l'équipe",
+    "accompagnement": {
+      "surtitre": "Accompagnement",
+      "titre1": "On s'occupe",
+      "titre2": "de la soirée",
+      "texte": "Grâce à un réseau de partenaires privilégiés, nous pouvons vous accompagner dans l'organisation de votre mariage.",
+      "points": "La wedding planner certifiée imagine la décoration et la réception.|Le technicien prépare le son et la mise en lumière de la salle.|Pour les gros événements, le consultant logistique suit l'installation.|Le DJ construit la soirée avec vous, à partir de votre playlist.",
+      "action": "Voir nos lieux partenaires"
+    },
+    "deroule": {
+      "surtitre": "Le déroulé",
+      "titre1": "Votre soirée,",
+      "titre2": "moment par moment",
+      "note": "Exemple de déroulé : chaque mariage a le sien."
+    },
+    "playlist": {
+      "surtitre": "Espace mariés",
+      "titre1": "Votre playlist,",
+      "titre2": "en trois minutes",
+      "texte": "Choisissez les styles qui vous ressemblent, notez les morceaux des grands moments et ceux à ne surtout pas passer. Le DJ part de là.",
+      "styles": "Les styles de la soirée",
+      "moments": "Les morceaux des grands moments",
+      "aPasser": "À passer absolument",
+      "aEviter": "À ne surtout pas passer",
+      "placeholderMoment": "Artiste et titre",
+      "placeholderListe": "Un morceau par ligne",
+      "egaliseur": "Votre soirée en un coup d'œil",
+      "vide": "Choisissez au moins un style.",
+      "recap": "{n} style(s) choisi(s)",
+      "envoyer": "Envoyer ma playlist",
+      "envoye": "Démonstration : votre playlist est prête, rien n'a été envoyé. Sur le site en ligne, elle arriverait directement au DJ.",
+      "donnees": "Ces informations servent uniquement à préparer votre soirée. Politique de confidentialité : à compléter."
+    }
+  },
+  "realisations": {
+    "surtitre": "Réalisations",
+    "titre1": "Nos soirées,",
+    "titre2": "en lumière",
+    "texte": "Ferme des Jallots, Blanche de Castille, salons et salles des fêtes : quelques soirées que nous avons mises en musique et en lumière.",
+    "action": "Voir la galerie",
+    "info": "Photos prises pendant nos soirées",
+    "filtres": "Filtrer les photos",
+    "tout": "Tout",
+    "mariages": "Mariages",
+    "soirees": "Soirées",
+    "entreprises": "Entreprises et collectivités",
+    "nb": "{n} photos",
+    "ouvrir": "Agrandir : {t}",
+    "precedent": "Photo précédente",
+    "suivant": "Photo suivante",
+    "fermer": "Fermer la photo",
+    "galerieTitre": "La galerie",
+    "partenaires": {
+      "surtitre": "Partenaires",
+      "titre1": "Ils travaillent",
+      "titre2": "avec nous",
+      "texte": "Lieux de réception, traiteur, photographes et fleuriste, en Essonne, dans les Yvelines, en Eure-et-Loir et en Île-de-France."
+    },
+    "imprimes": {
+      "a": "La salle de Blanche de Castille en bleu",
+      "b": "Scène sous portique lumineux",
+      "c": "Flûte de champagne sur le stand du salon du mariage"
+    }
+  },
+  "contact": {
+    "surtitre": "Contact et devis",
+    "titre1": "Parlons de",
+    "titre2": "votre date",
+    "texte": "Un appel suffit souvent pour savoir si votre date est libre. Pour un devis détaillé, la demande en quatre étapes ci-dessous nous donne tout ce qu'il faut.",
+    "action": "Faire ma demande de devis",
+    "info": "Basés à Dourdan, Essonne (91)",
+    "zone": "Nous intervenons en Essonne, dans les Yvelines et alentour, avec nos lieux partenaires jusqu'en Eure-et-Loir, dans le Val-de-Marne et en Seine-et-Marne.",
+    "photoAlt": "La piste de la Ferme des Jallots sous les faisceaux de lumière",
+    "devis": {
+      "surtitre": "Demande de devis",
+      "titre1": "Quatre étapes,",
+      "titre2": "une seule question à la fois",
+      "intro": "Vous pouvez revenir en arrière à tout moment et tout vérifier avant l'envoi.",
+      "note": "Démonstration : aucune donnée n'est envoyée.",
+      "e1": "Événement",
+      "e1q": "Quel événement préparez-vous ?",
+      "mariage": "Un mariage",
+      "mariageT": "Cérémonie, vin d'honneur, soirée.",
+      "anniversaire": "Un anniversaire",
+      "anniversaireT": "Ou une fête de famille.",
+      "entreprise": "Une soirée d'entreprise",
+      "entrepriseT": "Soirée, salon, fin d'année.",
+      "collectivite": "Une collectivité",
+      "collectiviteT": "Vœux, cérémonie, fête de la commune.",
+      "theme": "Une soirée à thème",
+      "themeT": "Nouvel An, Saint-Valentin, karaoké.",
+      "autre": "Autre chose",
+      "autreT": "Dites-nous tout à l'étape suivante.",
+      "e2": "Date et lieu",
+      "e2q": "Quand et où ?",
+      "date": "Date",
+      "lieu": "Lieu ou commune",
+      "lieuAide": "Le nom de la salle, ou au moins la commune.",
+      "invites": "Nombre d'invités, environ",
+      "e3": "Prestations",
+      "e3q": "Qu'est-ce qui vous intéresse ?",
+      "location": "Location de matériel",
+      "message": "Votre message",
+      "messagePh": "Le déroulé, l'ambiance voulue, vos questions…",
+      "e4": "Coordonnées",
+      "e4q": "Comment vous joindre ?",
+      "prenom": "Prénom",
+      "nom": "Nom",
+      "email": "E-mail",
+      "tel": "Téléphone",
+      "accord": "J'accepte que ces informations servent uniquement à répondre à ma demande.",
+      "obligatoires": "Les champs marqués d'un astérisque sont obligatoires.",
+      "donnees": "Vos données ne servent qu'à répondre à votre demande. Politique de confidentialité : à compléter.",
+      "recap": "Récapitulatif",
+      "recapq": "Tout est juste ?",
+      "retour": "Retour",
+      "continuer": "Continuer",
+      "revenir": "Revenir au récapitulatif",
+      "envoyer": "Envoyer la demande",
+      "merci": "Merci, votre demande est prête.",
+      "simule": "Démonstration : rien n'a été envoyé. Sur le site en ligne, la demande arriverait chez SO Events Animation, qui vous rappellerait.",
+      "nouvelle": "Nouvelle demande"
+    },
+    "autres": {
+      "titre": "Autres façons de nous joindre",
+      "telephone": "Par téléphone",
+      "email": "Par e-mail",
+      "facebook": "Sur Facebook",
+      "adresse": "Adresse"
+    }
+  },
+  "introuvable": {
+    "surtitre": "Erreur 404",
+    "titre1": "La piste",
+    "titre2": "est vide",
+    "texte": "Cette page n'existe pas ou plus. La soirée continue sur l'accueil.",
+    "retour": "Retour à l'accueil",
+    "alt": "Piste de danse vide après la fête, boule à facettes et confettis"
+  }
+}

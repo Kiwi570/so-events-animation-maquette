@@ -1,0 +1,6 @@
+[
+  { "cle": "dj", "titre": "Le DJ", "texte": "Passionné et professionnel de la musique généraliste.", "icone": "casque" },
+  { "cle": "technicien", "titre": "Le technicien", "texte": "Audiovisuel et éclairage : le son et la lumière de la soirée.", "icone": "projecteur" },
+  { "cle": "logistique", "titre": "Le consultant logistique", "texte": "Pour les gros événements : l'installation et le déroulé technique.", "icone": "plan" },
+  { "cle": "wedding-planner", "titre": "La wedding planner", "texte": "Certifiée : mariages, décoration et réceptions.", "icone": "alliances" }
+]

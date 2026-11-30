@@ -1,0 +1,140 @@
+{
+  "client": "SO Events Animation",
+  "activite": "spectacle",
+  "direction": "La salle s'allume",
+  "date": "2026-11-26T13:26:57.187Z",
+  "images": [
+    {
+      "nom": "mariages-salle",
+      "fichier": "mariages-salle.png",
+      "page": "Accueil",
+      "emplacement": "Image qui s'ouvre en plein écran : « Votre mariage » (ordinateur)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "mariages-salle",
+      "fichier": "mariages-salle-mobile.png",
+      "page": "Accueil",
+      "emplacement": "Image qui s'ouvre en plein écran : « Votre mariage » (téléphone)",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "ouverture-prestations",
+      "fichier": "ouverture-prestations.png",
+      "page": "Prestations",
+      "emplacement": "Ouverture scindée : texte à gauche, image à droite",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A DJ booth with a white translucent facade glowing cyan from inside, a mixing console and two turntables on top under magenta light, two speakers on white-draped tripod stands on either side, an empty parquet dance floor in front, pale walls washed in magenta, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "presta-decoration",
+      "fichier": "presta-decoration.png",
+      "page": "Accueil, Prestations",
+      "emplacement": "Carte « Décoration de salle »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A long wedding head table dressed with white linen, white flowers and candles in glass holders, white drapes behind it lit in soft magenta, a few small light specks from a mirror ball, nobody. Landscape composition, aspect ratio 3:2. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "presta-bar",
+      "fichier": "presta-bar.png",
+      "page": "Accueil, Prestations",
+      "emplacement": "Carte « Prestation Bar »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small elegant reception bar counter lit from underneath in cyan, rows of empty champagne coupes and stemmed glasses, bottles without any label, magenta uplight on the wall behind, nobody. Landscape composition, aspect ratio 3:2. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "presta-concert",
+      "fichier": "presta-concert.png",
+      "page": "Accueil, Prestations",
+      "emplacement": "Carte « Prestation Concert »",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A small live band on a low stage at the end of a reception room, seen from the back of the room: a singer, a guitarist and a drummer only as dark backlit silhouettes against magenta and amber stage light, light haze, a few guests seen from behind as dark silhouettes. Landscape composition, aspect ratio 3:2. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "location-materiel",
+      "fichier": "location-materiel.png",
+      "page": "Prestations",
+      "emplacement": "Section location de packs",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mécanismes"
+      ],
+      "consigne": "Professional sound and lighting gear neatly set up in an empty function room before an event: two speakers on tripod stands, an LED light bar, two moving-head lights and black flight cases on the floor, walls washed in magenta, nobody, tidy floor. Landscape composition, aspect ratio 3:2. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. The assembly shown complete and mechanically accurate, every part mounted exactly as on a real working machine, nothing floating or held loose by hand; or the parts lying still on the bench, not assembled. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "mariages-details",
+      "fichier": "mariages-details.png",
+      "page": "Mariages",
+      "emplacement": "Section accompagnement (wedding planner)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Detail of a wedding table: white linen, a folded napkin, crystal coupes, a small bouquet of white roses and eucalyptus, a lit candle, blurred magenta and cyan lights in the background, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "appel-facettes",
+      "fichier": "appel-facettes.png",
+      "page": "Toutes les pages",
+      "emplacement": "Fond de l'appel final de nuit",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "The dark wall of a reception room at night covered with small sharp light specks from a turning mirror ball, in magenta, cyan and white, deep shadow, abstract and calm, large empty dark area in the centre. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.png",
+      "page": "404",
+      "emplacement": "Ouverture de la page introuvable",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "An empty parquet dance floor after the party, a mirror ball hanging still, scattered confetti and a forgotten balloon, chairs pushed back around white tables, one soft magenta uplight left on, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Cinematic night-event photography, elegant and festive mood, palette of deep magenta, cyan and violet uplighting on white table linen and pale walls, with warm champagne highlights, coloured LED uplighters standing on the floor along the walls and a slowly turning mirror ball scattering small light specks, tactile white table linen, crystal glasses, pale stone or plaster walls, light haze, set in a French countryside reception venue south of Paris (a converted stone farmhouse or a small hotel function room), human scale, nothing like a nightclub or a festival stage on a summer wedding night, light atmospheric haze, subtle 35mm film grain, shallow depth of field, premium editorial look, photorealistic, high detail. No visible face, no brand names on any equipment, no setlist, no poster, no ticket, no real venue, no strobe pattern, no nudity. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

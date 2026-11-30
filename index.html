@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SO Events Animation : DJ, son et lumière pour vos soirées en Essonne</title>
+<meta name="description" content="DJ, sonorisation, mise en lumière, décoration et photobooth pour les mariages, soirées privées, entreprises et collectivités, depuis Dourdan (91).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://so-events-animation-maquette.vercel.app/">
+<style>:root{--fond:#F8F4EF;--texte:#1B1424;--voile-fond:#17111F;--ouverture-fond:#17111F;--menu-fond:#F8F4EF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#17111F">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SO Events Animation">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="SO Events Animation : DJ, son et lumière pour vos soirées en Essonne">
+<meta property="og:description" content="DJ, sonorisation, mise en lumière, décoration et photobooth pour les mariages, soirées privées, entreprises et collectivités, depuis Dourdan (91).">
+<meta property="og:url" content="https://so-events-animation-maquette.vercel.app/">
+<meta property="og:image" content="https://so-events-animation-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SO Events Animation : pyramide de coupes de champagne éclairée en cyan et magenta">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"SO Events Animation","description":"DJ, animation, sonorisation et mise en lumière pour les mariages, soirées privées, entreprises et collectivités, à Dourdan (Essonne).","telephone":"+33633356545","email":"info@soevents.fr","address":{"@type":"PostalAddress","postalCode":"91410","addressLocality":"Dourdan","addressRegion":"Essonne","addressCountry":"FR"},"areaServed":["Essonne","Yvelines"],"sameAs":["https://www.facebook.com/soeventsanimation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.png" alt="" width="480" height="115"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.png" alt="" width="480" height="115" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">DJ · Son · Lumière</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="SO Events Animation, accueil" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.png" alt="" width="480" height="115">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33633356545">Appeler 06 33 35 65 45</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-accueil theme-nuit" id="debut" aria-labelledby="titre-accueil">
+  <div class="ouv-scene">
+    <figure class="media ouv-eteinte" style="--cadrage:42% 45%;--cadrage-mobile:50% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-accueil-eteinte-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/ouverture-accueil-eteinte-1280.webp" srcset="/assets/images/ouverture-accueil-eteinte-640.webp 640w, /assets/images/ouverture-accueil-eteinte-1280.webp 1280w, /assets/images/ouverture-accueil-eteinte-1920.webp 1920w" sizes="100vw" alt="" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <figure class="media ouv-allumee" data-effet="allumage" style="--cadrage:42% 45%;--cadrage-mobile:50% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-accueil-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/ouverture-accueil-1280.webp" srcset="/assets/images/ouverture-accueil-640.webp 640w, /assets/images/ouverture-accueil-1280.webp 1280w, /assets/images/ouverture-accueil-1920.webp 1920w" sizes="100vw" alt="Pyramide de coupes de champagne éclairée en cyan, cabine DJ et projecteurs magenta à la Ferme des Jallots" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <span class="lueur" aria-hidden="true" data-boucle-css></span><span class="poursuite" aria-hidden="true" data-boucle-css></span>
+    <div class="faisceaux" aria-hidden="true" data-boucle-css><span></span><span></span><span></span><span></span><span></span></div>
+    <canvas class="facettes facettes--ouv" data-facettes="ouverture" data-effet="facettes" aria-hidden="true"></canvas>
+  </div>
+  <div class="boule" data-iris-centre="disque" role="img" aria-label="Boule à facettes">
+    <span class="boule-fil" aria-hidden="true"></span>
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <radialGradient id="boule-reflet" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#b9b3c6"/><stop offset="1" stop-color="#3b3248"/></radialGradient>
+        <clipPath id="boule-cercle"><circle cx="50" cy="50" r="46"/></clipPath>
+      </defs>
+      <circle cx="50" cy="50" r="46" fill="url(#boule-reflet)"/>
+      <g clip-path="url(#boule-cercle)"><g class="boule-facettes"><rect x="-2" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="7" y="-4" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="16" y="-4" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="25" y="-4" width="7.6" height="7.6" fill="#ffffff"/><rect x="34" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="43" y="-4" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="52" y="-4" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="61" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="70" y="-4" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="79" y="-4" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="88" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="97" y="-4" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="106" y="-4" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="115" y="-4" width="7.6" height="7.6" fill="#ffffff"/><rect x="124" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="133" y="-4" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="142" y="-4" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="151" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="160" y="-4" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="169" y="-4" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="178" y="-4" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="187" y="-4" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="2.5" y="5" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="11.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="20.5" y="5" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="29.5" y="5" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="38.5" y="5" width="7.6" height="7.6" fill="#ffffff"/><rect x="47.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="56.5" y="5" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="65.5" y="5" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="74.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="83.5" y="5" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="92.5" y="5" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="101.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="110.5" y="5" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="119.5" y="5" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="128.5" y="5" width="7.6" height="7.6" fill="#ffffff"/><rect x="137.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="146.5" y="5" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="155.5" y="5" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="164.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="173.5" y="5" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="182.5" y="5" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="191.5" y="5" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="-2" y="14" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="7" y="14" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="16" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="25" y="14" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="34" y="14" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="43" y="14" width="7.6" height="7.6" fill="#ffffff"/><rect x="52" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="61" y="14" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="70" y="14" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="79" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="88" y="14" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="97" y="14" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="106" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="115" y="14" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="124" y="14" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="133" y="14" width="7.6" height="7.6" fill="#ffffff"/><rect x="142" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="151" y="14" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="160" y="14" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="169" y="14" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="178" y="14" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="187" y="14" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="2.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="11.5" y="23" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="20.5" y="23" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="29.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="38.5" y="23" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="47.5" y="23" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="56.5" y="23" width="7.6" height="7.6" fill="#ffffff"/><rect x="65.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="74.5" y="23" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="83.5" y="23" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="92.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="101.5" y="23" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="110.5" y="23" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="119.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="128.5" y="23" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="137.5" y="23" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="146.5" y="23" width="7.6" height="7.6" fill="#ffffff"/><rect x="155.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="164.5" y="23" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="173.5" y="23" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="182.5" y="23" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="191.5" y="23" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="-2" y="32" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="7" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="16" y="32" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="25" y="32" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="34" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="43" y="32" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="52" y="32" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="61" y="32" width="7.6" height="7.6" fill="#ffffff"/><rect x="70" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="79" y="32" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="88" y="32" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="97" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="106" y="32" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="115" y="32" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="124" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="133" y="32" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="142" y="32" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="151" y="32" width="7.6" height="7.6" fill="#ffffff"/><rect x="160" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="169" y="32" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="178" y="32" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="187" y="32" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="2.5" y="41" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="11.5" y="41" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="20.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="29.5" y="41" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="38.5" y="41" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="47.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="56.5" y="41" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="65.5" y="41" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="74.5" y="41" width="7.6" height="7.6" fill="#ffffff"/><rect x="83.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="92.5" y="41" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="101.5" y="41" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="110.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="119.5" y="41" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="128.5" y="41" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="137.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="146.5" y="41" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="155.5" y="41" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="164.5" y="41" width="7.6" height="7.6" fill="#ffffff"/><rect x="173.5" y="41" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="182.5" y="41" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="191.5" y="41" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="-2" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="7" y="50" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="16" y="50" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="25" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="34" y="50" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="43" y="50" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="52" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="61" y="50" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="70" y="50" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="79" y="50" width="7.6" height="7.6" fill="#ffffff"/><rect x="88" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="97" y="50" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="106" y="50" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="115" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="124" y="50" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="133" y="50" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="142" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="151" y="50" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="160" y="50" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="169" y="50" width="7.6" height="7.6" fill="#ffffff"/><rect x="178" y="50" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="187" y="50" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="2.5" y="59" width="7.6" height="7.6" fill="#ffffff"/><rect x="11.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="20.5" y="59" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="29.5" y="59" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="38.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="47.5" y="59" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="56.5" y="59" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="65.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="74.5" y="59" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="83.5" y="59" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="92.5" y="59" width="7.6" height="7.6" fill="#ffffff"/><rect x="101.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="110.5" y="59" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="119.5" y="59" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="128.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="137.5" y="59" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="146.5" y="59" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="155.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="164.5" y="59" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="173.5" y="59" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="182.5" y="59" width="7.6" height="7.6" fill="#ffffff"/><rect x="191.5" y="59" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="-2" y="68" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="7" y="68" width="7.6" height="7.6" fill="#ffffff"/><rect x="16" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="25" y="68" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="34" y="68" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="43" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="52" y="68" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="61" y="68" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="70" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="79" y="68" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="88" y="68" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="97" y="68" width="7.6" height="7.6" fill="#ffffff"/><rect x="106" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="115" y="68" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="124" y="68" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="133" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="142" y="68" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="151" y="68" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="160" y="68" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="169" y="68" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="178" y="68" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="187" y="68" width="7.6" height="7.6" fill="#ffffff"/><rect x="2.5" y="77" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="11.5" y="77" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="20.5" y="77" width="7.6" height="7.6" fill="#ffffff"/><rect x="29.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="38.5" y="77" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="47.5" y="77" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="56.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="65.5" y="77" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="74.5" y="77" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="83.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="92.5" y="77" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="101.5" y="77" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="110.5" y="77" width="7.6" height="7.6" fill="#ffffff"/><rect x="119.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="128.5" y="77" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="137.5" y="77" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="146.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="155.5" y="77" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="164.5" y="77" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="173.5" y="77" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="182.5" y="77" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="191.5" y="77" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="-2" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="7" y="86" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="16" y="86" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="25" y="86" width="7.6" height="7.6" fill="#ffffff"/><rect x="34" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="43" y="86" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="52" y="86" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="61" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="70" y="86" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="79" y="86" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="88" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="97" y="86" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="106" y="86" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="115" y="86" width="7.6" height="7.6" fill="#ffffff"/><rect x="124" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="133" y="86" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="142" y="86" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="151" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="160" y="86" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="169" y="86" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="178" y="86" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="187" y="86" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="2.5" y="95" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="11.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="20.5" y="95" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="29.5" y="95" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="38.5" y="95" width="7.6" height="7.6" fill="#ffffff"/><rect x="47.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="56.5" y="95" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="65.5" y="95" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="74.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="83.5" y="95" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="92.5" y="95" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="101.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="110.5" y="95" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="119.5" y="95" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="128.5" y="95" width="7.6" height="7.6" fill="#ffffff"/><rect x="137.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="146.5" y="95" width="7.6" height="7.6" fill="#7fe6ee"/><rect x="155.5" y="95" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="164.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/><rect x="173.5" y="95" width="7.6" height="7.6" fill="rgba(255,255,255,.35)"/><rect x="182.5" y="95" width="7.6" height="7.6" fill="#ff7ac2"/><rect x="191.5" y="95" width="7.6" height="7.6" fill="rgba(40,30,55,.35)"/></g></g>
+      <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="ouv-texte conteneur">
+    <p class="surtitre ouv-sur">DJ · Sonorisation · Mise en lumière</p>
+    <h1 class="ouv-titre" id="titre-accueil">
+      <span class="ligne-masque"><span class="ouv-ligne">De la première coupe</span></span>
+      <span class="ligne-masque"><span class="ouv-ligne">au <em>dernier slow</em></span></span>
+    </h1>
+    <p class="ouv-intro ouv-apparait masque-ecran-tres-bas">Mariages, anniversaires, soirées d&#39;entreprise et vœux du maire : SO Events Animation met vos soirées en musique et en lumière, en Essonne et dans les Yvelines, depuis plus de 15 ans.</p>
+    <p class="ouv-actions ouv-apparait">
+      <a href="/contact#devis" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Vérifier ma date</a>
+      <a href="/prestations" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Prestations">Voir les prestations</a>
+    </p>
+    <p class="ouv-info ouv-apparait" data-info-cle><a href="tel:+33633356545">06 33 35 65 45</a> · Basés à Dourdan (91)</p>
+  </div>
+</section>
+<section class="publics" id="publics">
+  <div class="conteneur publics-grille">
+    <div class="publics-tete">
+      <h2 class="" data-anime="lignes">Une soirée réussie, <em>quel que soit le public</em></h2>
+      <ul class="publics-liste" data-anime="cascade">
+        <li>
+          <svg class="icone publics-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 6a3 3 0 0 1-6 0z"/><path d="M12 12v7M8.5 21h7"/><path d="M17.5 4.5l2-1M18.5 7.5h2.2"/></svg>
+          <h3>Particuliers</h3>
+          <p>Mariages, anniversaires, soirées dansantes et soirées à thèmes : la piste se remplit, du vin d&#39;honneur à la dernière chanson.</p>
+        </li><li>
+          <svg class="icone publics-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M8.5 21h7"/></svg>
+          <h3>Entreprises</h3>
+          <p>Soirées d&#39;entreprise et salons : sonorisation, DJ et mise en lumière de vos espaces.</p>
+        </li><li>
+          <svg class="icone publics-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9.5 10v9M14.5 10v9M19 10v9M3 21h18"/></svg>
+          <h3>Collectivités</h3>
+          <p>Vœux du maire, cérémonies et soirées de la commune : un son clair pour les discours, puis une vraie piste de danse.</p>
+        </li>
+      </ul>
+    </div>
+    <div class="chiffres" data-visuel>
+      <div class="egaliseur" aria-hidden="true" data-boucle-css data-effet="egaliseur"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="chiffre-bloc"><span class="chiffre-pre">plus de</span> <strong class="chiffre" data-compteur="15">15</strong> <span>ans de soirées</span></p>
+      <p class="chiffre-bloc"><strong class="chiffre" data-compteur="4">4</strong> <span>métiers réunis</span></p>
+      <p class="chiffre-bloc"><strong class="chiffre" data-compteur="8">8</strong> <span>prestations</span></p>
+    </div>
+  </div>
+</section>
+<section class="prestas" id="prestations">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Prestations</p>
+      <h2 class="" data-anime="lignes">Huit façons <em>de faire la fête</em></h2>
+      <p class="tete-texte" data-anime>Du DJ seul pour une petite salle au mariage complet dans une grande structure, chaque prestation se compose selon votre soirée. Tarifs sur devis.</p>
+    </div>
+    <ul class="prestas-grille" data-anime="cascade">
+      <li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/grande-salle-1300.webp" srcset="/assets/images/grande-salle-640.webp 640w, /assets/images/grande-salle-1024.webp 1024w, /assets/images/grande-salle-1300.webp 1300w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Mariage grande structure</h3>
+          <p>Son, lumière et DJ pour les grandes salles de réception, du vin d&#39;honneur à la fin de la soirée.</p>
+          <a href="/prestations#mariage-grande-structure" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Mariage grande structure">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/cabine-dj-1400.webp" srcset="/assets/images/cabine-dj-640.webp 640w, /assets/images/cabine-dj-1024.webp 1024w, /assets/images/cabine-dj-1400.webp 1400w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1400" height="934" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Prestation DJ petite salle</h3>
+          <p>Une installation compacte pour les salles plus intimes, sans rien perdre de l&#39;ambiance.</p>
+          <a href="/prestations#dj-petite-salle" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Prestation DJ petite salle">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:55% 40%">
+  <picture>
+    <img src="/assets/images/piste-jallots-1400.webp" srcset="/assets/images/piste-jallots-640.webp 640w, /assets/images/piste-jallots-1024.webp 1024w, /assets/images/piste-jallots-1400.webp 1400w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1400" height="933" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Prestation sur mesure</h3>
+          <p>Votre idée, notre matériel et notre équipe : on compose la soirée ensemble.</p>
+          <a href="/prestations#sur-mesure" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Prestation sur mesure">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-magenta-1300.webp" srcset="/assets/images/salle-magenta-640.webp 640w, /assets/images/salle-magenta-1024.webp 1024w, /assets/images/salle-magenta-1300.webp 1300w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1300" height="866" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Décoration de salle</h3>
+          <p>Tables, tentures et lumière : la salle à votre image, avec notre wedding planner.</p>
+          <a href="/prestations#decoration" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Décoration de salle">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/photobooth-1320.webp" srcset="/assets/images/photobooth-640.webp 640w, /assets/images/photobooth-1024.webp 1024w, /assets/images/photobooth-1320.webp 1320w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1320" height="880" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>PhotoBooth</h3>
+          <p>Un coin photo pour vos invités, et des souvenirs de la soirée.</p>
+          <a href="/prestations#photobooth" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : PhotoBooth">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/nouvel-an-1300.webp" srcset="/assets/images/nouvel-an-640.webp 640w, /assets/images/nouvel-an-1024.webp 1024w, /assets/images/nouvel-an-1300.webp 1300w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Soirée à thèmes</h3>
+          <p>Nouvel An, Saint-Valentin, karaoké : la musique et la lumière suivent le thème.</p>
+          <a href="/prestations#soiree-a-themes" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Soirée à thèmes">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-rouge-1320.webp" srcset="/assets/images/salle-rouge-640.webp 640w, /assets/images/salle-rouge-1024.webp 1024w, /assets/images/salle-rouge-1320.webp 1320w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1320" height="880" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Prestation Bar</h3>
+          <p>Un bar pour servir vos invités pendant la soirée.</p>
+          <a href="/prestations#bar" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Prestation Bar">Voir le détail</a>
+        </div>
+      </li><li class="presta-carte">
+        <figure class="media presta-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/piste-soiree-1300.webp" srcset="/assets/images/piste-soiree-640.webp 640w, /assets/images/piste-soiree-1024.webp 1024w, /assets/images/piste-soiree-1300.webp 1300w" sizes="(max-width: 760px) 30vw, 25vw" alt="" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <div class="presta-texte">
+          <h3>Prestation Concert</h3>
+          <p>Des musiciens en live : variété, musette, blues ou pop-rock.</p>
+          <a href="/prestations#concert" class="lien-fleche" data-libelle="Prestations" aria-label="Voir le détail : Prestation Concert">Voir le détail</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="mariage-plein theme-nuit" id="mariage" data-fx="plein-ecran" data-entete-cache>
+  <div data-collant>
+    <figure class="media mariage-media" data-fx-cible style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grande-salle-1300.webp" srcset="/assets/images/grande-salle-640.webp 640w, /assets/images/grande-salle-1024.webp 1024w, /assets/images/grande-salle-1300.webp 1300w" sizes="100vw" alt="Grande salle de mariage éclairée en magenta, invités sur la piste et tables rondes" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <p class="mariage-mots" aria-hidden="true"><span data-fx-ecarte="g">Votre</span> <span data-fx-ecarte="d">mariage</span></p>
+    <div class="mariage-legende" data-fx-apres>
+      <h2>Mariages chics dans des sites de prestige</h2>
+      <p>Une wedding planner certifiée, un DJ, un technicien son et lumière : toute l&#39;équipe s&#39;occupe de votre soirée, de la décoration à la dernière chanson.</p>
+      <a href="/mariages" class="bouton" data-libelle="Mariages">Préparer mon mariage</a>
+    </div>
+  </div>
+</section>
+<section class="nuancier theme-champagne" id="lumiere" data-scene>
+  <div class="nuancier-cadre" data-collant>
+    <div class="conteneur nuancier-grille">
+      <div class="nuancier-texte">
+        <p class="surtitre">Mise en lumière</p>
+        <h2>Une même salle, <em>trois soirées</em></h2>
+        <p class="masque-ecran-bas nuancier-intro">Blanche de Castille, à Dourdan : des projecteurs posés au pied des murs suffisent à changer toute l&#39;ambiance d&#39;une salle, sans toucher à sa décoration.</p>
+        <div class="nuancier-pastilles" role="group" aria-label="Couleur de la salle">
+          <button type="button" class="pastille" data-nuance="0" data-legende="Bleu et cyan · Blanche de Castille, Dourdan" aria-pressed="true" style="--teinte:#2EC4CF"><span class="pastille-rond" aria-hidden="true"></span><span>Bleu et cyan</span></button><button type="button" class="pastille" data-nuance="1" data-legende="Rouge · Soirée de la Saint-Valentin" aria-pressed="false" style="--teinte:#E0262F"><span class="pastille-rond" aria-hidden="true"></span><span>Rouge</span></button><button type="button" class="pastille" data-nuance="2" data-legende="Magenta et ambre · Soirée karaoké" aria-pressed="false" style="--teinte:#D1006F"><span class="pastille-rond" aria-hidden="true"></span><span>Magenta et ambre</span></button>
+        </div>
+        <p class="nuancier-legende" data-nuance-legende aria-live="polite">Bleu et cyan · Blanche de Castille, Dourdan</p>
+        <p class="nuancier-aide masque-ecran-bas">Faites défiler, ou choisissez une couleur.</p>
+      </div>
+      <div class="nuancier-pile" data-effet="nuancier" style="--teinte:#2EC4CF">
+        <figure class="media nuance est-active" data-index="0" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/salle-bleue-1500.webp" srcset="/assets/images/salle-bleue-640.webp 640w, /assets/images/salle-bleue-1024.webp 1024w, /assets/images/salle-bleue-1500.webp 1500w" sizes="(max-width: 760px) 100vw, 55vw" alt="Salle de l&#39;hôtel Blanche de Castille à Dourdan mise en lumière en bleu et cyan, tables dressées de blanc" width="1500" height="1000" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media nuance" data-index="1" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/salle-rouge-1320.webp" srcset="/assets/images/salle-rouge-640.webp 640w, /assets/images/salle-rouge-1024.webp 1024w, /assets/images/salle-rouge-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 55vw" alt="La salle de Blanche de Castille en rouge pour une soirée de Saint-Valentin, pétales sur les nappes" width="1320" height="880" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media nuance" data-index="2" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/salle-magenta-1300.webp" srcset="/assets/images/salle-magenta-640.webp 640w, /assets/images/salle-magenta-1024.webp 1024w, /assets/images/salle-magenta-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 55vw" alt="La salle de Blanche de Castille en magenta et ambre, bougie verte sur une table ronde" width="1300" height="866" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="equipe" id="equipe">
+  <div class="conteneur equipe-grille">
+    <figure class="media equipe-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salon-dj-1600.webp" srcset="/assets/images/salon-dj-640.webp 640w, /assets/images/salon-dj-1024.webp 1024w, /assets/images/salon-dj-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" alt="Stand SO Events au salon du mariage : cabine DJ blanche, danseuses et lumières roses" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture><figcaption class="media-legende">Le stand SO Events au salon du mariage.</figcaption>
+</figure>
+    <div class="equipe-texte">
+      <p class="surtitre">L&#39;équipe</p>
+      <h2 class="" data-anime="lignes">Quatre métiers, <em>une seule équipe</em></h2>
+      <p data-anime>Plus de 15 ans de soirées, et une équipe qui couvre tout ce qu&#39;une fête demande.</p>
+      <ul class="equipe-liste" data-anime="cascade">
+        <li><svg class="icone equipe-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.5"/></svg><div><h3>Le DJ</h3><p>Passionné et professionnel de la musique généraliste.</p></div></li><li><svg class="icone equipe-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V12"/><path d="M8 21h8"/><path d="M7 4h10l-2 8H9z"/><path d="M4 2l3 2M20 2l-3 2"/></svg><div><h3>Le technicien</h3><p>Audiovisuel et éclairage : le son et la lumière de la soirée.</p></div></li><li><svg class="icone equipe-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 2.5h6v3H9zM8 10h8M8 14h8M8 18h5"/></svg><div><h3>Le consultant logistique</h3><p>Pour les gros événements : l&#39;installation et le déroulé technique.</p></div></li><li><svg class="icone equipe-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5.5"/><circle cx="15" cy="12" r="5.5"/><path d="M13.5 4.5l1.5-2 1.5 2"/></svg><div><h3>La wedding planner</h3><p>Certifiée : mariages, décoration et réceptions.</p></div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="styles" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel>
+    <p data-fx-rangee>Variété · Musette · Blues · Pop-rock · Variété · Musette · Blues · Pop-rock · Variété · Musette · Blues · Pop-rock ·</p>
+  </div>
+  <p class="conteneur styles-texte" data-anime>Et quand vous voulez du live, nous faisons venir des formations musicales.</p>
+</section>
+<section class="lieux theme-champagne" id="lieux">
+  <div class="conteneur lieux-grille">
+    <figure class="plan" data-visuel>
+  <svg viewBox="0 0 560 440" role="img" aria-label="Plan schématique des partenaires autour de Dourdan" data-fx="trace">
+    <circle class="plan-anneau" cx="262.8" cy="291.8" r="100.9" fill="none" data-fx-trait/>
+    <text class="plan-km" x="338.4" y="216.2">20 km</text><circle class="plan-anneau" cx="262.8" cy="291.8" r="201.8" fill="none" data-fx-trait/>
+    <text class="plan-km" x="410.1" y="144.5">40 km</text><circle class="plan-anneau" cx="262.8" cy="291.8" r="302.7" fill="none" data-fx-trait/>
+    <text class="plan-km" x="481.7" y="72.9">60 km</text>
+    <circle class="plan-paris" cx="388.8" cy="108.1" r="5"/>
+    <text class="plan-ville plan-ville--paris" x="397.8" y="112.1">Paris</text>
+    <g class="plan-point" style="--i:0"><circle class="plan-halo" cx="266.9" cy="286.7" r="11"/><circle class="plan-pastille" cx="266.9" cy="286.7" r="5"/></g><g class="plan-point" style="--i:1"><circle class="plan-halo" cx="178.5" cy="263.2" r="11"/><circle class="plan-pastille" cx="178.5" cy="263.2" r="5"/></g><g class="plan-point" style="--i:2"><circle class="plan-halo" cx="36.2" cy="187" r="11"/><circle class="plan-pastille" cx="36.2" cy="187" r="5"/></g><g class="plan-point" style="--i:3"><circle class="plan-halo" cx="420.6" cy="137.2" r="11"/><circle class="plan-pastille" cx="420.6" cy="137.2" r="5"/></g><g class="plan-point" style="--i:4"><circle class="plan-halo" cx="486.8" cy="37.5" r="11"/><circle class="plan-pastille" cx="486.8" cy="37.5" r="5"/></g><g class="plan-point" style="--i:5"><circle class="plan-halo" cx="356.3" cy="262.1" r="11"/><circle class="plan-pastille" cx="356.3" cy="262.1" r="5"/></g><g class="plan-point" style="--i:6"><circle class="plan-halo" cx="102.7" cy="339.4" r="11"/><circle class="plan-pastille" cx="102.7" cy="339.4" r="5"/></g><g class="plan-point" style="--i:7"><circle class="plan-halo" cx="294.6" cy="382.5" r="11"/><circle class="plan-pastille" cx="294.6" cy="382.5" r="5"/></g>
+    <circle class="plan-base" cx="262.8" cy="291.8" r="9"/>
+    <text class="plan-ville plan-ville--base" x="248.8" y="317.8">Dourdan</text>
+  </svg>
+  <figcaption>Plan schématique, distances à vol d&#39;oiseau depuis Dourdan.</figcaption>
+</figure>
+    <div>
+      <p class="surtitre">Partenaires</p>
+      <h2 class="" data-anime="lignes">Un réseau de lieux <em>et de prestataires</em></h2>
+      <p data-anime>Lieux de réception, traiteur, photographes et fleuriste : SO Events Animation travaille avec des partenaires en Essonne, dans les Yvelines et alentour.</p>
+      <ul class="lieux-liste" data-anime="cascade">
+        <li><strong>Blanche de Castille</strong><span>Lieu de réception et restauration · Dourdan (91)</span></li><li><strong>Rambouillet Réception</strong><span>Traiteur et lieu de réception · Orphin (78)</span></li><li><strong>Les écuries du Moulin XII</strong><span>Lieu de réception et restauration · Sainte-Gemme-Moronval (28)</span></li><li><strong>Les Salons de la Tourelle</strong><span>Lieu de réception et restauration · Maisons-Alfort (94)</span></li><li><strong>Elysée Mariage</strong><span>Lieu de réception et restauration · Mitry-Mory (77)</span></li><li><strong>Studio Ludomorand</strong><span>Photographe, studio photo · La Norville (91)</span></li><li><strong>Anart&#39;is Photographies</strong><span>Photographe · Nogent-le-Phaye (28)</span></li><li><strong>Eclat Floral</strong><span>Créations florales · Guillerval (91)</span></li>
+      </ul>
+      <p><a href="/realisations#partenaires" class="lien-fleche" data-libelle="Réalisations">Voir les partenaires</a></p>
+    </div>
+  </div>
+</section>
+<section class="appel theme-nuit" id="appel" aria-labelledby="appel-titre">
+  <canvas class="facettes" data-facettes data-effet="facettes" data-visuel aria-hidden="true"></canvas>
+  <div class="conteneur appel-grille">
+    <h2 id="appel-titre" data-anime="lignes">Votre date <em>est-elle libre ?</em></h2>
+    <div class="appel-corps" data-anime>
+      <p>Dites-nous la date, le lieu et le nombre d&#39;invités : nous revenons vers vous avec une proposition.</p>
+      <form class="appel-form" action="/contact" method="get" data-appel-date>
+        <label for="appel-date">Date de votre soirée</label>
+        <div class="appel-ligne">
+          <input id="appel-date" name="date" type="date" required>
+          <button class="bouton" type="submit">Vérifier ma date</button>
+        </div>
+      </form>
+      <p class="appel-tel">Ou appelez le <a href="tel:+33633356545">06 33 35 65 45</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied theme-nuit" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="SO Events Animation" width="480" height="115" loading="lazy">
+      <p>DJ · Son · Lumière</p>
+      <p>Basés à Dourdan, en Essonne</p>
+    </div>
+    <div>
+      <h2 class="pied-titre">Nous joindre</h2>
+      <p><a href="tel:+33633356545">06 33 35 65 45</a><br><span class="email-texte">info@soevents.fr</span><br>91410 Dourdan, Essonne</p>
+      <p><a href="https://www.facebook.com/soeventsanimation" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)">Suivre sur Facebook</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <h2 class="pied-titre">Sommaire</h2>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+    <p>SIRET 819 863 812 00015 · APE 9329Z · RCS Évry · RC Pro MMA Entreprise<br>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé. © SO Events Animation</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33633356545">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+</div>
+</body>
+</html>

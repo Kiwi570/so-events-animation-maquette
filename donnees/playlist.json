@@ -1,0 +1,8 @@
+{
+  "styles": ["Variété française", "Années 80", "Disco et funk", "Pop d'aujourd'hui", "Rock", "Musette", "Latino", "Slows"],
+  "moments": [
+    { "cle": "entree", "titre": "Entrée des mariés" },
+    { "cle": "bal", "titre": "Ouverture de bal" },
+    { "cle": "slow", "titre": "Dernier slow" }
+  ]
+}

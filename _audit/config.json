@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.so-events-animation.com",
+  "pagesTypes": ["/", "/prestations", "/mariages", "/realisations", "/contact"],
+  "effets": ["allumage", "facettes", "nuancier", "egaliseur", "deroule", "playlist", "ouverture-prestations", "ouverture-mariages", "ouverture-realisations", "ouverture-contact"],
+  "grille": { "dispenses": {} }
+}

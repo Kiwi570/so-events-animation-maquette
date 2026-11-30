@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EntertainmentBusiness",
+  "name": "SO Events Animation",
+  "description": "DJ, animation, sonorisation et mise en lumière pour les mariages, soirées privées, entreprises et collectivités, à Dourdan (Essonne).",
+  "telephone": "+33633356545",
+  "email": "info@soevents.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "91410",
+    "addressLocality": "Dourdan",
+    "addressRegion": "Essonne",
+    "addressCountry": "FR"
+  },
+  "areaServed": [
+    "Essonne",
+    "Yvelines"
+  ],
+  "sameAs": [
+    "https://www.facebook.com/soeventsanimation"
+  ]
+}

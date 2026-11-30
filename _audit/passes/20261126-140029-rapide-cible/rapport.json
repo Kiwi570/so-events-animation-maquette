@@ -1,0 +1,810 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/contact-fr.jpg",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/mariages-fr.jpg",
+      "etape": "fichiers",
+      "page": "mariages.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/prestations-fr.jpg",
+      "etape": "fichiers",
+      "page": "prestations.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/realisations-fr.jpg",
+      "etape": "fichiers",
+      "page": "realisations.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(1) > strong.chiffre « 15 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(1) > span.chiffre-pre:nth-of-type(1) « PLUS DE »",
+      "lieux": [
+        "1366×768 normal",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(2) > strong.chiffre « 4 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(1) > strong.chiffre « 15 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(3) > strong.chiffre « 8 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.publics-grille > div.chiffres:nth-of-type(2) > p.chiffre-bloc:nth-of-type(2) > strong.chiffre « 4 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.nuancier-cadre > div.conteneur.nuancier-grille > div.nuancier-texte:nth-of-type(1) > p.surtitre:nth-of-type(1) « MISE EN LUMIÈRE »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#lieux > div.conteneur.lieux-grille > div > p.surtitre:nth-of-type(1) « PARTENAIRES »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.lieux-grille > div > p:nth-of-type(3) > a.lien-fleche « Voir les partenaires »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "salle-rouge (3/5, faible, 43 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(2) > picture > img « La salle de Blanche de Castille en rouge pour une  »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.ouv-texte.conteneur:nth-of-type(3) > p.ouv-info.ouv-apparait:nth-of-type(4) « 06 33 35 65 45 · Basés à Dourdan (91) »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.46:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.ouv-texte.conteneur:nth-of-type(3) > p.surtitre.ouv-sur:nth-of-type(1) « DJ · SONORISATION · MISE EN LUMIÈRE »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.nuancier-cadre > div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(1) « Bleu et cyan · Blanche de Castille, Dourdan »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(1) > figcaption.media-legende « Bleu et cyan · Blanche de Castille, Dourdan »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.nuancier-cadre > div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(2) « Rouge · Soirée de la Saint-Valentin »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(2) > figcaption.media-legende « Rouge · Soirée de la Saint-Valentin »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.nuancier-cadre > div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(3) « Magenta et ambre · Soirée karaoké »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(3) > figcaption.media-legende « Magenta et ambre · Soirée karaoké »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.nuancier-grille > div.nuancier-pile:nth-of-type(2) > figure.media.nuance:nth-of-type(1) > figcaption.media-legende « Bleu et cyan · Blanche de Castille, Dourdan »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.nuancier-cadre > div.conteneur.nuancier-grille > div.nuancier-texte:nth-of-type(1) > p.nuancier-aide.masque-ecran-tres-bas:nth-of-type(3) « Faites défiler, ou choisissez une couleur. »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": ".nuancier-texte > .surtitre ; .lieux-grille > div > .surtitre ; a[href$=\"realisations#partenaires\"]",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#devis > div.fpe__cadre.conteneur > div.fpe__tete:nth-of-type(1) > p.surtitre:nth-of-type(1) « DEMANDE DE DEVIS »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "1366×768 normal",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".fpe__tete > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "204 × 43 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ouv-contact-grille > div > p.ouv-apparait.grand-numero:nth-of-type(2) > a « 06 33 35 65 45 »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.fpe__progression:nth-of-type(1) > ol.fpe__reperes > li.fpe__repere.est-actif:nth-of-type(1) > span.fpe__nom:nth-of-type(2) « Votre événement »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#accompagnement > div.conteneur.accomp-grille > div > p.surtitre:nth-of-type(1) « ACCOMPAGNEMENT »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.accomp-grille > div > p:nth-of-type(3) > a.lien-fleche « Voir nos lieux partenaires »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".accomp-grille > div > .surtitre ; .lien-fleche",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "photobooth (3/5, faible, 39 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « Photobooth installé devant un rideau doré, tapis r »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "salle-rouge (3/5, faible, 39 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « La salle de Blanche de Castille en rouge pour une  »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "photobooth (3/5, faible, 41 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « Photobooth installé devant un rideau doré, tapis r »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "salle-rouge (3/5, faible, 41 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « La salle de Blanche de Castille en rouge pour une  »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "4.25:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#partenaires > div.conteneur > div.tete-section > p.surtitre:nth-of-type(1) « PARTENAIRES »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image non chargée",
+      "detail": "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#galerie > div.visionneuse:nth-of-type(2) > img",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/realisations",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".tete-section > .surtitre",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "mariages.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "358 × 49 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/prestations",
+      "taille": "390×844",
+      "lieux": [
+        "390×844"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "grande-salle (3/5, 99 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div > figure.media.mariage-media > picture > img « Grande salle de mariage éclairée en magenta, invit »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "grande-salle (3/5, 100 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div > figure.media.mariage-media > picture > img « Grande salle de mariage éclairée en magenta, invit »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#devis > div.fpe__cadre.conteneur > div.fpe__tete:nth-of-type(1) > p.fpe__note:nth-of-type(3) « Démonstration : aucune donnée n'est envoyée. »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.5 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.fpe__carton:nth-of-type(2) > form.fpe__form > div.fpe__progression:nth-of-type(1) > p.fpe__etat « ÉTAPE 1 SUR 5 · VOTRE ÉVÉNEMENT »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.playlist-ecran > div.playlist-eq.hors-ecran > span:nth-of-type(1) > b « Variété française »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.playlist-ecran > div.playlist-eq.hors-ecran > span:nth-of-type(3) > b « Disco et funk »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/mariages",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.playlist-ecran > div.playlist-eq.hors-ecran > span:nth-of-type(4) > b « Pop d'aujourd'hui »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "grande-salle (3/5, 41 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « Grande salle de mariage éclairée en magenta, invit »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "photo moyenne affichée en très grand",
+      "detail": "piste-jallots (3/5, 41 % de l'écran) : une image notée 4 ou 5 à cette taille",
+      "etape": "mesures",
+      "page": "/prestations",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.presta-bloc-grille > figure.media.presta-bloc-media > picture > img « Piste de danse de la Ferme des Jallots, murs de pi »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 50 ms (différence 62 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/prestations",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (5.9 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.8 %), voir comparaisons/rechargement-mariages-*.png",
+      "etape": "parcours",
+      "page": "/mariages",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "fluidite",
+      "raison": "browserContext.close: Target page, context or browser has been closed",
+      "etape": "fluidite"
+    },
+    {
+      "controle": "mouvement",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "mouvement"
+    },
+    {
+      "controle": "vitesse",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "vitesse"
+    },
+    {
+      "controle": "captures",
+      "raison": "browser.newContext: Target page, context or browser has been closed",
+      "etape": "captures"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 30,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 5,
+    "liens et boutons": 5,
+    "liens profonds": 16,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 4,
+    "tient dans l’écran": 2,
+    "fluidité": 5
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 2 étape(s) notée(s), 14 min de travail pour 30 min de budget, 4 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /contact, /mariages, /prestations, /realisations.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2892 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2802 ms depuis le premier octet",
+    "Ouverture /mariages (1366×768) : 2791 ms depuis le premier octet",
+    "Ouverture /prestations (1366×768) : 2790 ms depuis le premier octet",
+    "film de l'ouverture /prestations 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /realisations (1366×768) : 2866 ms depuis le premier octet",
+    "film de l'ouverture /realisations 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture / (390×844) : 2875 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2787 ms depuis le premier octet",
+    "film de l'ouverture /contact 390×844 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /mariages (390×844) : 2782 ms depuis le premier octet",
+    "Ouverture /prestations (390×844) : 2781 ms depuis le premier octet",
+    "Ouverture /realisations (390×844) : 2883 ms depuis le premier octet",
+    "bords de l’écran / 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 361 images d’intro, 6 de voile et 108 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Changements de hauteur /contact : aucun effet ScrollTrigger, rien à recalculer.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /mariages : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /prestations : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /realisations : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 395, tâche la plus longue 53 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 136, tâche la plus longue 0 ms",
+    "Fluidité /mariages 1366×768 (molette) : 0 % d'images lentes sur 227, tâche la plus longue 0 ms",
+    "Fluidité /prestations 1366×768 (molette) : 0 % d'images lentes sur 376, tâche la plus longue 0 ms",
+    "Fluidité /realisations 1366×768 (molette) : 0 % d'images lentes sur 229, tâche la plus longue 0 ms"
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en rideau"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

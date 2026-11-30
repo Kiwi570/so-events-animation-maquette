@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SO Events Animation · trois directions</title>
+<style>
+@font-face{font-family:"Playfair Display";src:url(playfair.ttf) format("truetype");font-weight:400 900;font-style:normal}
+@font-face{font-family:"Playfair Display";src:url(playfair-i.ttf) format("truetype");font-weight:400 900;font-style:italic}
+@font-face{font-family:"Bodoni Moda";src:url(bodoni.ttf) format("truetype");font-weight:400 900;font-style:normal}
+@font-face{font-family:"Bodoni Moda";src:url(bodoni-i.ttf) format("truetype");font-weight:400 900;font-style:italic}
+@font-face{font-family:"Outfit";src:url(outfit.ttf) format("truetype");font-weight:100 900}
+@font-face{font-family:"Syne";src:url(syne.ttf) format("truetype");font-weight:400 800}
+@font-face{font-family:"Manrope";src:url(manrope.ttf) format("truetype");font-weight:200 800}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.5 Outfit,system-ui,sans-serif;background:#ecebe8;color:#1a1a1a;padding:28px}
+header.tete{display:flex;gap:24px;align-items:center;margin-bottom:22px}
+header.tete img{height:64px}
+header.tete h1{font:600 26px/1.2 Outfit}
+header.tete p{color:#555;font-size:15px}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:1100px){.grille{grid-template-columns:minmax(0,1fr)}}
+.dir{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.dir .bandeau{padding:14px 18px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:1px solid #eee}
+.dir .bandeau b{font:700 19px/1.2 Outfit}
+.dir .bandeau span{font-size:13px;color:#666}
+.reco{background:#D1006F;color:#fff!important;padding:3px 9px;border-radius:20px;font-size:12px!important;font-weight:600;white-space:nowrap}
+.mock{position:relative;aspect-ratio:16/10;overflow:hidden}
+.mock img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mock .nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:10px;letter-spacing:.04em}
+.mock .nav i{font-style:normal;padding:5px 10px;border-radius:20px;font-weight:600}
+.mock .txt{position:absolute;left:16px;bottom:16px;right:16px}
+.mock .sur{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.mock .btn{display:inline-block;margin-top:10px;font-size:10.5px;padding:7px 13px;border-radius:30px;font-weight:600}
+.corps{padding:16px 18px 20px;display:flex;flex-direction:column;gap:14px;font-size:14.5px}
+.corps h3{font:600 12px/1 Outfit;letter-spacing:.12em;text-transform:uppercase;color:#888;margin-bottom:6px}
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.pal div{border-radius:8px;height:62px;padding:6px;display:flex;flex-direction:column;justify-content:flex-end;font-size:10.5px;line-height:1.2;border:1px solid rgba(0,0,0,.08)}
+.pal div small{opacity:.85}
+.typo .t{font-size:30px;line-height:1.05;margin-bottom:4px}
+.typo .x{font-size:13.5px;color:#444}
+ol{padding-left:20px}
+ol li{margin-bottom:2px}
+.idee{border-left:3px solid #D1006F;padding-left:10px}
+.note{font-size:13px;color:#7a3b00;background:#fff4e5;padding:8px 10px;border-radius:8px}
+footer{margin-top:22px;font-size:13.5px;color:#555;max-width:900px}
+</style>
+</head>
+<body>
+<header class="tete">
+  <img src="logo.png" alt="Logo SO Events Animation">
+  <div>
+    <h1>SO Events Animation · trois directions pour la maquette</h1>
+    <p>Photos : les vraies salles mises en lumière par SO Events (filigrane retiré par recadrage). Couleurs : le magenta du logo, assombri pour les boutons (texte blanc 5,3:1).</p>
+  </div>
+</header>
+
+<div class="grille">
+
+<!-- A -->
+<section class="dir">
+  <div class="bandeau"><b>A · La salle s'allume</b><span class="reco">Recommandé</span></div>
+  <div class="mock" style="background:#17111F">
+    <img class="ph" src="a.jpg" alt="" style="filter:saturate(1.05)">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,17,31,.55) 0,rgba(23,17,31,.1) 35%,rgba(23,17,31,.88) 100%)"></div>
+    <div class="nav" style="color:#F8F4EF"><span style="font-weight:700">SO Events</span><span>Prestations · Mariages · Galerie · Contact</span><i style="background:#D1006F;color:#fff">Demander un devis</i></div>
+    <div class="txt" style="color:#F8F4EF">
+      <div class="sur">DJ · Sonorisation · Mise en lumière · Dourdan, Essonne</div>
+      <div style="font:500 31px/1.02 'Playfair Display'">De la première coupe<br>au <em style="color:#FF5CAD">dernier slow</em></div>
+      <span class="btn" style="background:#D1006F;color:#fff">Vérifier ma date</span>
+    </div>
+  </div>
+  <div class="corps">
+    <div class="idee"><h3>L'idée</h3>Le vrai métier de SO Events en image : leurs salles, nappes blanches le jour, puis les projecteurs qui montent le long des murs en magenta et en cyan. À l'ouverture, la salle s'allume ; ensuite, la lumière ne revient que par touches (reflets de boule à facettes sur les titres, appel final de nuit).</div>
+    <div><h3>Palette</h3><div class="pal">
+      <div style="background:#F8F4EF">Nappe<br><small>#F8F4EF · fond</small></div>
+      <div style="background:#EFE4D6">Champagne<br><small>#EFE4D6 · 2e fond</small></div>
+      <div style="background:#17111F;color:#F8F4EF">Nuit<br><small>#17111F · ouverture, appel, pied</small></div>
+      <div style="background:#D1006F;color:#fff">Magenta<br><small>#D1006F · boutons</small></div>
+      <div style="background:#2EC4CF">Cyan<br><small>#2EC4CF · lumière</small></div>
+    </div></div>
+    <div class="typo"><h3>Typographies</h3><div class="t" style="font-family:'Playfair Display';font-weight:500">Une soirée <em style="color:#D1006F">à votre image</em></div><div class="x">Titres Playfair Display (un mot en italique magenta) · texte Outfit, rond comme le logo.</div></div>
+    <div><h3>Plan de l'accueil</h3><ol>
+      <li>Ouverture de nuit : la vraie salle qui s'allume, titre et bouton « Vérifier ma date ».</li>
+      <li>Bande claire : entreprises, particuliers, collectivités ; plus de 15 ans.</li>
+      <li>Les huit prestations en grandes cartes photo.</li>
+      <li>Le déroulé d'une soirée de mariage, frise qui se trace (vin d'honneur → dernier slow).</li>
+      <li>Mise en lumière : nuancier, la salle change de couleur (aperçu illustratif).</li>
+      <li>L'équipe : DJ, technicien, logistique, wedding planner ; musiciens live.</li>
+      <li>Réalisations : vraies photos en grand (Ferme des Jallots, Blanche de Castille…).</li>
+      <li>Lieux partenaires (Essonne, Yvelines, Eure-et-Loir).</li>
+      <li>Appel final de nuit : « Votre date est-elle libre ? » + devis.</li>
+    </ol></div>
+    <div><h3>Animations</h3>Salle qui s'allume (intro) · reflets de boule à facettes qui glissent sur les titres au défilement · frise qui se trace · cartes en cascade · photos qui s'ouvrent en rideau · nuancier de lumière · égaliseur discret sur les chiffres.</div>
+    <div><h3>Favorite la plus proche</h3>Tiki Cassis (clair et sombre alternés, belles photos du lieu) et Les Plus Hautes Eaux pour le soin de la nuit.</div>
+  </div>
+</section>
+
+<!-- B -->
+<section class="dir">
+  <div class="bandeau"><b>B · Photobooth</b><span>Pop et ludique</span></div>
+  <div class="mock" style="background:#FBFAF7">
+    <div class="nav" style="color:#121212"><span style="font-weight:700">SO Events</span><span>Prestations · Fêtes · Galerie · Contact</span><i style="background:#121212;color:#fff">Devis</i></div>
+    <div style="position:absolute;right:16px;top:38px;bottom:14px;width:30%;background:#fff;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.18);transform:rotate(3deg);display:grid;grid-template-rows:repeat(3,1fr);gap:5px">
+      <img src="b.jpg" alt="" style="width:100%;height:100%;object-fit:cover"><img src="d.jpg" alt="" style="width:100%;height:100%;object-fit:cover"><img src="e.jpg" alt="" style="width:100%;height:100%;object-fit:cover">
+    </div>
+    <div class="txt" style="right:40%;color:#121212">
+      <div class="sur" style="color:#D1006F;font-weight:700">Mariage · Anniversaire · Karaoké · Soirée à thème</div>
+      <div style="font:800 30px/.98 Syne;letter-spacing:-.01em">Faites la fête,<br><span style="background:#FFD23F;padding:0 4px">on s'occupe</span><br>du reste</div>
+      <span class="btn" style="background:#D1006F;color:#fff">Composer ma soirée</span>
+    </div>
+  </div>
+  <div class="corps">
+    <div class="idee"><h3>L'idée</h3>Le photobooth, une de leurs prestations : les vraies photos arrivent en bandes de tirages qui se développent et s'empilent. Couleurs franches de projecteurs en aplats, ton joyeux pour toutes les fêtes (anniversaires, entreprises, vœux du maire), pas seulement le mariage.</div>
+    <div><h3>Palette</h3><div class="pal">
+      <div style="background:#FBFAF7">Papier<br><small>#FBFAF7 · fond</small></div>
+      <div style="background:#FFD23F">Jaune<br><small>#FFD23F · bandes</small></div>
+      <div style="background:#121212;color:#fff">Encre<br><small>#121212 · texte, appel</small></div>
+      <div style="background:#D1006F;color:#fff">Magenta<br><small>#D1006F · boutons</small></div>
+      <div style="background:#00A6B5">Cyan<br><small>#00A6B5 · touches</small></div>
+    </div></div>
+    <div class="typo"><h3>Typographies</h3><div class="t" style="font-family:Syne;font-weight:800">La piste est ouverte</div><div class="x">Titres Syne très gras et larges · texte Manrope.</div></div>
+    <div><h3>Plan de l'accueil</h3><ol>
+      <li>Ouverture claire : grand titre et bande photobooth de trois vraies photos.</li>
+      <li>Bandeau de mots qui défile : toutes les fêtes.</li>
+      <li>Prestations en tickets colorés qui glissent.</li>
+      <li>Karaoké et soirées à thèmes : bande jaune.</li>
+      <li>Galerie en bandes de tirages qui s'empilent.</li>
+      <li>Location : Pack Sono, Éclairages, DJ, à la carte.</li>
+      <li>L'équipe et les musiciens live.</li>
+      <li>Appel final noir : « On prend votre date ? ».</li>
+    </ol></div>
+    <div><h3>Animations</h3>Tirages qui se développent · pile de photos qui se distribue · tickets qui glissent · bandeau de mots · un seul flash d'appareil à l'ouverture.</div>
+    <div><h3>Favorite la plus proche</h3>Nolanis (clair, couleurs franches, cartes nettes).</div>
+    <div class="note">Moins « mariage chic » que ce que met en avant la page Partenaires.</div>
+  </div>
+</section>
+
+<!-- C -->
+<section class="dir">
+  <div class="bandeau"><b>C · Soirée de prestige</b><span>Sombre velours</span></div>
+  <div class="mock" style="background:#140C1A">
+    <img class="ph" src="c.jpg" alt="" style="opacity:.75">
+    <div style="position:absolute;inset:0;background:radial-gradient(120% 90% at 30% 100%,rgba(20,12,26,.92) 0,rgba(20,12,26,.35) 60%,rgba(20,12,26,.5) 100%)"></div>
+    <div class="nav" style="color:#F4EEE6"><span style="font-weight:700">SO Events</span><span>Prestations · Mariages · Lieux · Contact</span><i style="border:1px solid #D8B46A;color:#D8B46A">Devis</i></div>
+    <div class="txt" style="color:#F4EEE6">
+      <div class="sur" style="color:#D8B46A">Mariages chics · sites de prestige</div>
+      <div style="font:500 32px/1 'Bodoni Moda'">Le soir où <em style="color:#D8B46A">tout brille</em></div>
+      <span class="btn" style="background:#D1006F;color:#fff">Réserver ma date</span>
+    </div>
+  </div>
+  <div class="corps">
+    <div class="idee"><h3>L'idée</h3>Une boule à facettes dessinée en 3D tourne dans l'ouverture et ses reflets balaient la page ; fond nuit prune, or champagne, mariages chics dans des sites de prestige.</div>
+    <div><h3>Palette</h3><div class="pal">
+      <div style="background:#140C1A;color:#F4EEE6">Nuit prune<br><small>#140C1A · fond</small></div>
+      <div style="background:#231628;color:#F4EEE6">Velours<br><small>#231628 · 2e fond</small></div>
+      <div style="background:#F4EEE6">Ivoire<br><small>#F4EEE6 · devis, contact</small></div>
+      <div style="background:#D8B46A">Champagne<br><small>#D8B46A · titres</small></div>
+      <div style="background:#D1006F;color:#fff">Magenta<br><small>#D1006F · boutons</small></div>
+    </div></div>
+    <div class="typo"><h3>Typographies</h3><div class="t" style="font-family:'Bodoni Moda';font-weight:500">Votre <em>ouverture de bal</em></div><div class="x">Titres Bodoni Moda · texte Outfit.</div></div>
+    <div><h3>Plan de l'accueil</h3><ol>
+      <li>Ouverture : boule à facettes en 3D et vraie salle en fond.</li>
+      <li>Mariages chics : accompagnement de la wedding planner.</li>
+      <li>Prestations en salons qui défilent.</li>
+      <li>Déroulé de la soirée.</li>
+      <li>Réalisations en plein cadre.</li>
+      <li>Lieux partenaires.</li>
+      <li>Appel final ivoire.</li>
+    </ol></div>
+    <div><h3>Animations</h3>Boule à facettes 3D · reflets qui balaient les titres · photos plein cadre en parallaxe · lignes d'or qui se tracent.</div>
+    <div><h3>Favorite la plus proche</h3>Les Plus Hautes Eaux (nuit élégante).</div>
+    <div class="note">Trois maquettes de DJ de la bibliothèque sont déjà sombres, et un loueur de son a demandé plus de clair après la v1.</div>
+  </div>
+</section>
+
+</div>
+<footer>Communs aux trois : vraies photos du client recadrées sans filigrane, images générées seulement pour les ambiances (jamais présentées comme une soirée de SO Events), aucun prix inventé (« Tarifs sur devis »), demande de devis en étapes, et outil « Votre playlist » pour l'espace mariés (simulé).</footer>
+</body>
+</html>

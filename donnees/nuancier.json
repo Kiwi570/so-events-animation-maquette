@@ -1,0 +1,5 @@
+[
+  { "cle": "bleu", "nom": "Bleu et cyan", "legende": "Blanche de Castille, Dourdan", "image": "salle-bleue", "couleur": "#2EC4CF", "cadrage": "50% 55%" },
+  { "cle": "rouge", "nom": "Rouge", "legende": "Soirée de la Saint-Valentin", "image": "salle-rouge", "couleur": "#E0262F", "cadrage": "45% 55%" },
+  { "cle": "magenta", "nom": "Magenta et ambre", "legende": "Soirée karaoké", "image": "salle-magenta", "couleur": "#D1006F", "cadrage": "50% 55%" }
+]

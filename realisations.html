@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisations et partenaires · SO Events Animation</title>
+<meta name="description" content="Mariages, soirées, salons et vœux du maire : nos soirées en photos, et nos partenaires en Essonne et alentour.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://so-events-animation-maquette.vercel.app/realisations">
+<style>:root{--fond:#F8F4EF;--texte:#1B1424;--voile-fond:#17111F;--ouverture-fond:#17111F;--menu-fond:#F8F4EF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#17111F">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SO Events Animation">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisations et partenaires · SO Events Animation">
+<meta property="og:description" content="Mariages, soirées, salons et vœux du maire : nos soirées en photos, et nos partenaires en Essonne et alentour.">
+<meta property="og:url" content="https://so-events-animation-maquette.vercel.app/realisations">
+<meta property="og:image" content="https://so-events-animation-maquette.vercel.app/assets/partage/realisations-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Réalisations de SO Events Animation">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"SO Events Animation","description":"DJ, animation, sonorisation et mise en lumière pour les mariages, soirées privées, entreprises et collectivités, à Dourdan (Essonne).","telephone":"+33633356545","email":"info@soevents.fr","address":{"@type":"PostalAddress","postalCode":"91410","addressLocality":"Dourdan","addressRegion":"Essonne","addressCountry":"FR"},"areaServed":["Essonne","Yvelines"],"sameAs":["https://www.facebook.com/soeventsanimation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.png" alt="" width="480" height="115"><span data-voile-libelle>Réalisations</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.png" alt="" width="480" height="115" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">DJ · Son · Lumière</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="SO Events Animation, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.png" alt="" width="480" height="115">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33633356545">Appeler 06 33 35 65 45</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-realisations theme-nuit" id="debut" aria-labelledby="titre-real">
+  <div class="conteneur ouv-real-grille">
+    <div>
+      <p class="surtitre ouv-sur">Réalisations</p>
+      <h1 id="titre-real"><span class="ligne-masque"><span class="ouv-ligne">Nos soirées,</span></span> <span class="ligne-masque"><span class="ouv-ligne"><em>en lumière</em></span></span></h1>
+      <p class="ouv-apparait masque-ecran-bas">Ferme des Jallots, Blanche de Castille, salons et salles des fêtes : quelques soirées que nous avons mises en musique et en lumière.</p>
+      <p class="ouv-apparait ouv-actions"><a class="bouton" href="#galerie" data-action-principale>Voir la galerie</a></p>
+      <p class="ouv-apparait ouv-info-claire" data-info-cle>Photos prises pendant nos soirées</p>
+    </div>
+    <div class="tirages" data-iris-centre>
+      <figure class="media tirage tirage--a" data-effet="ouverture-realisations" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-bleue-1500.webp" srcset="/assets/images/salle-bleue-640.webp 640w, /assets/images/salle-bleue-1024.webp 1024w, /assets/images/salle-bleue-1500.webp 1500w" sizes="(max-width: 760px) 60vw, 26vw" alt="La salle de Blanche de Castille en bleu" width="1500" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure><figure class="media tirage tirage--b" data-effet="ouverture-realisations" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/scene-lumiere-843.webp" srcset="/assets/images/scene-lumiere-640.webp 640w, /assets/images/scene-lumiere-843.webp 843w" sizes="(max-width: 760px) 60vw, 26vw" alt="Scène sous portique lumineux" width="843" height="562" loading="lazy" decoding="async">
+  </picture>
+</figure><figure class="media tirage tirage--c" data-effet="ouverture-realisations" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/stand-salon-1000.webp" srcset="/assets/images/stand-salon-640.webp 640w, /assets/images/stand-salon-1000.webp 1000w" sizes="(max-width: 760px) 60vw, 26vw" alt="Flûte de champagne sur le stand du salon du mariage" width="1000" height="1250" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+</section>
+<section class="galerie-section" id="galerie" aria-labelledby="titre-galerie">
+  <div class="conteneur">
+    <div class="galerie-barre">
+      <h2 id="titre-galerie" data-anime="lignes">La galerie</h2>
+      <div class="filtres" role="group" aria-label="Filtrer les photos">
+        <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout</button><button type="button" class="filtre" data-filtre="mariages" aria-pressed="false">Mariages</button><button type="button" class="filtre" data-filtre="soirees" aria-pressed="false">Soirées</button><button type="button" class="filtre" data-filtre="entreprises" aria-pressed="false">Entreprises et collectivités</button>
+      </div>
+      <p class="galerie-compte" data-compte data-modele="{n} photos" aria-live="polite">11 photos</p>
+    </div>
+    <ul class="galerie-real" data-anime="cascade">
+      <li class="real-item real-item--large" id="photo-pyramide" data-categorie="mariages" data-titre="Mariage à la Ferme des Jallots">
+        <a class="real-lien" href="#photo-pyramide" data-sans-transition aria-label="Agrandir : Mariage à la Ferme des Jallots">
+          <figure class="media real-media" style="--cadrage:40% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-mariages-mobile-640.webp 640w, /assets/images/ouverture-mariages-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 33vw">
+    <img src="/assets/images/ouverture-mariages-1280.webp" srcset="/assets/images/ouverture-mariages-640.webp 640w, /assets/images/ouverture-mariages-1280.webp 1280w, /assets/images/ouverture-mariages-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 33vw" alt="Pyramide de coupes de champagne éclairée en cyan devant la cabine DJ, à la Ferme des Jallots" width="1280" height="548" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Mariage à la Ferme des Jallots</p>
+      </li><li class="real-item" id="photo-grande-salle" data-categorie="mariages" data-titre="Mariage en grande salle">
+        <a class="real-lien" href="#photo-grande-salle" data-sans-transition aria-label="Agrandir : Mariage en grande salle">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grande-salle-1300.webp" srcset="/assets/images/grande-salle-640.webp 640w, /assets/images/grande-salle-1024.webp 1024w, /assets/images/grande-salle-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 33vw" alt="Grande salle de mariage éclairée en magenta, invités sur la piste et tables rondes" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Mariage en grande salle</p>
+      </li><li class="real-item" id="photo-ferme-jallots" data-categorie="mariages" data-titre="La piste de la Ferme des Jallots">
+        <a class="real-lien" href="#photo-ferme-jallots" data-sans-transition aria-label="Agrandir : La piste de la Ferme des Jallots">
+          <figure class="media real-media" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/piste-jallots-1400.webp" srcset="/assets/images/piste-jallots-640.webp 640w, /assets/images/piste-jallots-1024.webp 1024w, /assets/images/piste-jallots-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 33vw" alt="Piste de danse de la Ferme des Jallots, murs de pierre et faisceaux de lumière, danseurs en contre-jour" width="1400" height="933" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">La piste de la Ferme des Jallots</p>
+      </li><li class="real-item" id="photo-cabine" data-categorie="soirees" data-titre="La cabine DJ en place">
+        <a class="real-lien" href="#photo-cabine" data-sans-transition aria-label="Agrandir : La cabine DJ en place">
+          <figure class="media real-media" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/cabine-dj-1400.webp" srcset="/assets/images/cabine-dj-640.webp 640w, /assets/images/cabine-dj-1024.webp 1024w, /assets/images/cabine-dj-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 33vw" alt="Le DJ de SO Events derrière sa cabine blanche éclairée en bleu, enceintes sur pieds habillés de blanc" width="1400" height="934" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">La cabine DJ en place</p>
+      </li><li class="real-item" id="photo-nouvel-an" data-categorie="soirees" data-titre="Soirée du Nouvel An">
+        <a class="real-lien" href="#photo-nouvel-an" data-sans-transition aria-label="Agrandir : Soirée du Nouvel An">
+          <figure class="media real-media" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/nouvel-an-1300.webp" srcset="/assets/images/nouvel-an-640.webp 640w, /assets/images/nouvel-an-1024.webp 1024w, /assets/images/nouvel-an-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 33vw" alt="Soirée du Nouvel An : danseuse à coiffe de plumes et invités sur la piste couverte de confettis" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Soirée du Nouvel An</p>
+      </li><li class="real-item" id="photo-saint-valentin" data-categorie="soirees" data-titre="Saint-Valentin à Blanche de Castille">
+        <a class="real-lien" href="#photo-saint-valentin" data-sans-transition aria-label="Agrandir : Saint-Valentin à Blanche de Castille">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-rouge-1320.webp" srcset="/assets/images/salle-rouge-640.webp 640w, /assets/images/salle-rouge-1024.webp 1024w, /assets/images/salle-rouge-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 33vw" alt="La salle de Blanche de Castille en rouge pour une soirée de Saint-Valentin, pétales sur les nappes" width="1320" height="880" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Saint-Valentin à Blanche de Castille</p>
+      </li><li class="real-item" id="photo-karaoke" data-categorie="soirees" data-titre="Soirée karaoké à Blanche de Castille">
+        <a class="real-lien" href="#photo-karaoke" data-sans-transition aria-label="Agrandir : Soirée karaoké à Blanche de Castille">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salle-magenta-1300.webp" srcset="/assets/images/salle-magenta-640.webp 640w, /assets/images/salle-magenta-1024.webp 1024w, /assets/images/salle-magenta-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 33vw" alt="La salle de Blanche de Castille en magenta et ambre, bougie verte sur une table ronde" width="1300" height="866" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Soirée karaoké à Blanche de Castille</p>
+      </li><li class="real-item" id="photo-piste" data-categorie="soirees" data-titre="Soirée dansante">
+        <a class="real-lien" href="#photo-piste" data-sans-transition aria-label="Agrandir : Soirée dansante">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/piste-soiree-1300.webp" srcset="/assets/images/piste-soiree-640.webp 640w, /assets/images/piste-soiree-1024.webp 1024w, /assets/images/piste-soiree-1300.webp 1300w" sizes="(max-width: 760px) 100vw, 33vw" alt="Couples qui dansent sous les projecteurs magenta" width="1300" height="867" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Soirée dansante</p>
+      </li><li class="real-item" id="photo-photobooth" data-categorie="soirees" data-titre="Le photobooth">
+        <a class="real-lien" href="#photo-photobooth" data-sans-transition aria-label="Agrandir : Le photobooth">
+          <figure class="media real-media" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/photobooth-1320.webp" srcset="/assets/images/photobooth-640.webp 640w, /assets/images/photobooth-1024.webp 1024w, /assets/images/photobooth-1320.webp 1320w" sizes="(max-width: 760px) 100vw, 33vw" alt="Photobooth installé devant un rideau doré, tapis rouge et flash studio" width="1320" height="880" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Le photobooth</p>
+      </li><li class="real-item" id="photo-salon" data-categorie="entreprises" data-titre="Stand au salon du mariage">
+        <a class="real-lien" href="#photo-salon" data-sans-transition aria-label="Agrandir : Stand au salon du mariage">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/salon-dj-1600.webp" srcset="/assets/images/salon-dj-640.webp 640w, /assets/images/salon-dj-1024.webp 1024w, /assets/images/salon-dj-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 33vw" alt="Stand SO Events au salon du mariage : cabine DJ blanche, danseuses et lumières roses" width="1600" height="1066" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Stand au salon du mariage</p>
+      </li><li class="real-item" id="photo-voeux" data-categorie="entreprises" data-titre="Vœux du maire">
+        <a class="real-lien" href="#photo-voeux" data-sans-transition aria-label="Agrandir : Vœux du maire">
+          <figure class="media real-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/voeux-maire-930.webp" srcset="/assets/images/voeux-maire-640.webp 640w, /assets/images/voeux-maire-930.webp 930w" sizes="(max-width: 760px) 100vw, 33vw" alt="Vœux du maire dans une salle des fêtes, sonorisation et estrade" width="930" height="620" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        </a>
+        <p class="real-titre">Vœux du maire</p>
+      </li>
+    </ul>
+  </div>
+  <div class="visionneuse" role="dialog" aria-modal="true" aria-label="La galerie" data-recouvrement hidden>
+    <p class="visionneuse-legende" aria-live="polite"></p>
+    <button type="button" class="visionneuse-fermer" aria-label="Fermer la photo">×</button>
+    <button type="button" class="visionneuse-prec" aria-label="Photo précédente">←</button>
+    <button type="button" class="visionneuse-suiv" aria-label="Photo suivante">→</button>
+  </div>
+</section>
+<section class="partenaires theme-champagne" id="partenaires" aria-labelledby="titre-part">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Partenaires</p>
+      <h2 id="titre-part" data-anime="lignes">Ils travaillent <em>avec nous</em></h2>
+      <p data-anime>Lieux de réception, traiteur, photographes et fleuriste, en Essonne, dans les Yvelines, en Eure-et-Loir et en Île-de-France.</p>
+    </div>
+    <ul class="part-liste" data-anime="cascade" data-visuel>
+      <li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3>Blanche de Castille</h3><p>Lieu de réception et restauration</p><p class="part-ville">Dourdan (91)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3>Rambouillet Réception</h3><p>Traiteur et lieu de réception</p><p class="part-ville">Orphin (78)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3>Les écuries du Moulin XII</h3><p>Lieu de réception et restauration</p><p class="part-ville">Sainte-Gemme-Moronval (28)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3>Les Salons de la Tourelle</h3><p>Lieu de réception et restauration</p><p class="part-ville">Maisons-Alfort (94)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><div><h3>Elysée Mariage</h3><p>Lieu de réception et restauration</p><p class="part-ville">Mitry-Mory (77)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg><div><h3>Studio Ludomorand</h3><p>Photographe, studio photo</p><p class="part-ville">La Norville (91)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg><div><h3>Anart&#39;is Photographies</h3><p>Photographe</p><p class="part-ville">Nogent-le-Phaye (28)</p></div></li><li><svg class="icone part-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="2.2"/><path d="M12 6.8C11 3.5 13 3.5 12 6.8M14.2 9c3.3-1 3.3 1 0 0M12 11.2c1 3.3-1 3.3 0 0M9.8 9c-3.3 1-3.3-1 0 0"/><path d="M12 13v8M12 17c-2.5-.2-4-1.6-4.5-3.5M12 19c2.3-.3 3.6-1.6 4-3.2"/></svg><div><h3>Eclat Floral</h3><p>Créations florales</p><p class="part-ville">Guillerval (91)</p></div></li>
+    </ul>
+  </div>
+</section>
+<section class="appel theme-nuit" id="appel" aria-labelledby="appel-titre">
+  <canvas class="facettes" data-facettes data-effet="facettes" data-visuel aria-hidden="true"></canvas>
+  <div class="conteneur appel-grille">
+    <h2 id="appel-titre" data-anime="lignes">Votre date <em>est-elle libre ?</em></h2>
+    <div class="appel-corps" data-anime>
+      <p>Dites-nous la date, le lieu et le nombre d&#39;invités : nous revenons vers vous avec une proposition.</p>
+      <form class="appel-form" action="/contact" method="get" data-appel-date>
+        <label for="appel-date">Date de votre soirée</label>
+        <div class="appel-ligne">
+          <input id="appel-date" name="date" type="date" required>
+          <button class="bouton" type="submit">Vérifier ma date</button>
+        </div>
+      </form>
+      <p class="appel-tel">Ou appelez le <a href="tel:+33633356545">06 33 35 65 45</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied theme-nuit" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="SO Events Animation" width="480" height="115" loading="lazy">
+      <p>DJ · Son · Lumière</p>
+      <p>Basés à Dourdan, en Essonne</p>
+    </div>
+    <div>
+      <h2 class="pied-titre">Nous joindre</h2>
+      <p><a href="tel:+33633356545">06 33 35 65 45</a><br><span class="email-texte">info@soevents.fr</span><br>91410 Dourdan, Essonne</p>
+      <p><a href="https://www.facebook.com/soeventsanimation" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)">Suivre sur Facebook</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <h2 class="pied-titre">Sommaire</h2>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations" aria-current="page">Réalisations</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+    <p>SIRET 819 863 812 00015 · APE 9329Z · RCS Évry · RC Pro MMA Entreprise<br>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé. © SO Events Animation</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33633356545">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+</div>
+</body>
+</html>

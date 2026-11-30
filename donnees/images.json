@@ -1,0 +1,1170 @@
+{
+  "ouverture-accueil": {
+    "nom": "ouverture-accueil",
+    "source": "../recu/retouche/pyramide.jpg",
+    "role": "ouverture",
+    "alt": "Pyramide de coupes de champagne éclairée en cyan, cabine DJ et projecteurs magenta à la Ferme des Jallots",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "52191087ecd63793",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "42% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 5.6,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1732,
+      "height": 974,
+      "source": [
+        1734,
+        974
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1732 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-accueil-640.webp",
+      "ouverture-accueil-1280.webp",
+      "ouverture-accueil-1920.webp",
+      "ouverture-accueil-mobile-640.webp"
+    ],
+    "poids": {
+      "ouverture-accueil-640.webp": 49530,
+      "ouverture-accueil-1280.webp": 160198,
+      "ouverture-accueil-1920.webp": 279286,
+      "ouverture-accueil-mobile-640.webp": 127914
+    },
+    "media": "c.media({ nom: 'ouverture-accueil', alt: \"Pyramide de coupes de champagne éclairée en cyan, cabine DJ et projecteurs magenta à la Ferme des Jallots\", cadrage: '42% 45%', cadrageMobile: '50% 45%', sizes: '100vw', priorite: true })"
+  },
+  "ouverture-accueil-eteinte": {
+    "nom": "ouverture-accueil-eteinte",
+    "source": "../recu/retouche/pyramide-eteinte.jpg",
+    "role": "ouverture",
+    "alt": "",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "48c27fadf23bba88",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "42% 45%",
+    "sujet": {
+      "x": 3,
+      "y": 11.1,
+      "l": 97,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 2,
+      "top": 0,
+      "width": 1732,
+      "height": 974,
+      "source": [
+        1734,
+        974
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,11 fois (source de 1732 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-accueil-eteinte-640.webp",
+      "ouverture-accueil-eteinte-1280.webp",
+      "ouverture-accueil-eteinte-1920.webp",
+      "ouverture-accueil-eteinte-mobile-640.webp"
+    ],
+    "poids": {
+      "ouverture-accueil-eteinte-640.webp": 16846,
+      "ouverture-accueil-eteinte-1280.webp": 54274,
+      "ouverture-accueil-eteinte-1920.webp": 93586,
+      "ouverture-accueil-eteinte-mobile-640.webp": 45210
+    },
+    "media": "c.media({ nom: 'ouverture-accueil-eteinte', alt: \"\", cadrage: '42% 45%', cadrageMobile: '50% 45%', sizes: '100vw', priorite: true })"
+  },
+  "salle-bleue": {
+    "nom": "salle-bleue",
+    "source": "../recu/retouche/salle-bleue.jpg",
+    "role": "galerie",
+    "alt": "Salle de l'hôtel Blanche de Castille à Dourdan mise en lumière en bleu et cyan, tables dressées de blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ff7811987a02265a",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1500
+    ],
+    "mobile": null,
+    "cadrage": "45% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 26.3,
+      "l": 96.9,
+      "h": 69.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 14,
+      "width": 1580,
+      "height": 1053,
+      "source": [
+        1580,
+        1067
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-bleue-640.webp",
+      "salle-bleue-1024.webp",
+      "salle-bleue-1500.webp"
+    ],
+    "poids": {
+      "salle-bleue-640.webp": 37172,
+      "salle-bleue-1024.webp": 73394,
+      "salle-bleue-1500.webp": 119672
+    },
+    "media": "c.media({ nom: 'salle-bleue', alt: \"Salle de l'hôtel Blanche de Castille à Dourdan mise en lumière en bleu et cyan, tables dressées de blanc\", cadrage: '45% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "salle-rouge": {
+    "nom": "salle-rouge",
+    "source": "../recu/retouche/salle-rouge.jpg",
+    "role": "galerie",
+    "alt": "La salle de Blanche de Castille en rouge pour une soirée de Saint-Valentin, pétales sur les nappes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5951102dade517f9",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 18.8,
+      "y": 9.4,
+      "l": 81.2,
+      "h": 65.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 880,
+      "source": [
+        1320,
+        1069
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-rouge-640.webp",
+      "salle-rouge-1024.webp",
+      "salle-rouge-1320.webp"
+    ],
+    "poids": {
+      "salle-rouge-640.webp": 27320,
+      "salle-rouge-1024.webp": 53100,
+      "salle-rouge-1320.webp": 75278
+    },
+    "media": "c.media({ nom: 'salle-rouge', alt: \"La salle de Blanche de Castille en rouge pour une soirée de Saint-Valentin, pétales sur les nappes\", cadrage: '50% 36%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "salle-magenta": {
+    "nom": "salle-magenta",
+    "source": "../recu/retouche/salle-magenta.jpg",
+    "role": "galerie",
+    "alt": "La salle de Blanche de Castille en magenta et ambre, bougie verte sur une table ronde",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "59e08a7a8cf59e4d",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "41% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 3.4,
+      "l": 96.9,
+      "h": 96.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 11,
+      "width": 1310,
+      "height": 873,
+      "source": [
+        1310,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salle-magenta-640.webp",
+      "salle-magenta-1024.webp",
+      "salle-magenta-1300.webp"
+    ],
+    "poids": {
+      "salle-magenta-640.webp": 31368,
+      "salle-magenta-1024.webp": 57544,
+      "salle-magenta-1300.webp": 76818
+    },
+    "media": "c.media({ nom: 'salle-magenta', alt: \"La salle de Blanche de Castille en magenta et ambre, bougie verte sur une table ronde\", cadrage: '41% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "grande-salle": {
+    "nom": "grande-salle",
+    "source": "../recu/retouche/grande-salle.jpg",
+    "role": "galerie",
+    "alt": "Grande salle de mariage éclairée en magenta, invités sur la piste et tables rondes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "85ce053425a0ffd0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "62% 59%",
+    "sujet": {
+      "x": 0,
+      "y": 0.3,
+      "l": 100,
+      "h": 95.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 80,
+      "width": 1380,
+      "height": 920,
+      "source": [
+        1380,
+        1000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grande-salle-640.webp",
+      "grande-salle-1024.webp",
+      "grande-salle-1300.webp"
+    ],
+    "poids": {
+      "grande-salle-640.webp": 39744,
+      "grande-salle-1024.webp": 77890,
+      "grande-salle-1300.webp": 108468
+    },
+    "media": "c.media({ nom: 'grande-salle', alt: \"Grande salle de mariage éclairée en magenta, invités sur la piste et tables rondes\", cadrage: '62% 59%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "cabine-dj": {
+    "nom": "cabine-dj",
+    "source": "../recu/retouche/cabine-dj.jpg",
+    "role": "galerie",
+    "alt": "Le DJ de SO Events derrière sa cabine blanche éclairée en bleu, enceintes sur pieds habillés de blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cec16f5b82813484",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "61% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 99.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1480,
+      "height": 987,
+      "source": [
+        1480,
+        1025
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cabine-dj-640.webp",
+      "cabine-dj-1024.webp",
+      "cabine-dj-1400.webp"
+    ],
+    "poids": {
+      "cabine-dj-640.webp": 20922,
+      "cabine-dj-1024.webp": 41306,
+      "cabine-dj-1400.webp": 63294
+    },
+    "media": "c.media({ nom: 'cabine-dj', alt: \"Le DJ de SO Events derrière sa cabine blanche éclairée en bleu, enceintes sur pieds habillés de blanc\", cadrage: '61% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "piste-jallots": {
+    "nom": "piste-jallots",
+    "source": "../recu/retouche/piste-jallots.jpg",
+    "role": "galerie",
+    "alt": "Piste de danse de la Ferme des Jallots, murs de pierre et faisceaux de lumière, danseurs en contre-jour",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "67035b6218a01b34",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "51% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 16.5,
+      "l": 100,
+      "h": 83.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1460,
+      "height": 973,
+      "source": [
+        1460,
+        1355
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piste-jallots-640.webp",
+      "piste-jallots-1024.webp",
+      "piste-jallots-1400.webp"
+    ],
+    "poids": {
+      "piste-jallots-640.webp": 26046,
+      "piste-jallots-1024.webp": 51950,
+      "piste-jallots-1400.webp": 85030
+    },
+    "media": "c.media({ nom: 'piste-jallots', alt: \"Piste de danse de la Ferme des Jallots, murs de pierre et faisceaux de lumière, danseurs en contre-jour\", cadrage: '51% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "nouvel-an": {
+    "nom": "nouvel-an",
+    "source": "../recu/retouche/nouvel-an.jpg",
+    "role": "galerie",
+    "alt": "Soirée du Nouvel An : danseuse à coiffe de plumes et invités sur la piste couverte de confettis",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3a22702bc90e2228",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "69% 29%",
+    "sujet": {
+      "x": 25,
+      "y": 0,
+      "l": 75,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1350,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "nouvel-an-640.webp",
+      "nouvel-an-1024.webp",
+      "nouvel-an-1300.webp"
+    ],
+    "poids": {
+      "nouvel-an-640.webp": 30602,
+      "nouvel-an-1024.webp": 56266,
+      "nouvel-an-1300.webp": 76112
+    },
+    "media": "c.media({ nom: 'nouvel-an', alt: \"Soirée du Nouvel An : danseuse à coiffe de plumes et invités sur la piste couverte de confettis\", cadrage: '69% 29%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "piste-soiree": {
+    "nom": "piste-soiree",
+    "source": "../recu/retouche/piste-soiree.jpg",
+    "role": "galerie",
+    "alt": "Couples qui dansent sous les projecteurs magenta",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "052a9bd3e1754026",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1300
+    ],
+    "mobile": null,
+    "cadrage": "76% 46%",
+    "sujet": {
+      "x": 62.5,
+      "y": 7.9,
+      "l": 34.4,
+      "h": 92
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 92,
+      "width": 1320,
+      "height": 880,
+      "source": [
+        1320,
+        1012
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "piste-soiree-640.webp",
+      "piste-soiree-1024.webp",
+      "piste-soiree-1300.webp"
+    ],
+    "poids": {
+      "piste-soiree-640.webp": 19974,
+      "piste-soiree-1024.webp": 38452,
+      "piste-soiree-1300.webp": 53992
+    },
+    "media": "c.media({ nom: 'piste-soiree', alt: \"Couples qui dansent sous les projecteurs magenta\", cadrage: '76% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "salon-dj": {
+    "nom": "salon-dj",
+    "source": "../recu/retouche/salon-dj.jpg",
+    "role": "galerie",
+    "alt": "Stand SO Events au salon du mariage : cabine DJ blanche, danseuses et lumières roses",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ef5c8b881944e28f",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "51% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 312,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "salon-dj-640.webp",
+      "salon-dj-1024.webp",
+      "salon-dj-1600.webp"
+    ],
+    "poids": {
+      "salon-dj-640.webp": 38638,
+      "salon-dj-1024.webp": 76400,
+      "salon-dj-1600.webp": 144382
+    },
+    "media": "c.media({ nom: 'salon-dj', alt: \"Stand SO Events au salon du mariage : cabine DJ blanche, danseuses et lumières roses\", cadrage: '51% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "photobooth": {
+    "nom": "photobooth",
+    "source": "../recu/retouche/photobooth.jpg",
+    "role": "galerie",
+    "alt": "Photobooth installé devant un rideau doré, tapis rouge et flash studio",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e70502bd47043635",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1024,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "47% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 880,
+      "source": [
+        1320,
+        880
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "photobooth-640.webp",
+      "photobooth-1024.webp",
+      "photobooth-1320.webp"
+    ],
+    "poids": {
+      "photobooth-640.webp": 50392,
+      "photobooth-1024.webp": 110312,
+      "photobooth-1320.webp": 162520
+    },
+    "media": "c.media({ nom: 'photobooth', alt: \"Photobooth installé devant un rideau doré, tapis rouge et flash studio\", cadrage: '47% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "voeux-maire": {
+    "nom": "voeux-maire",
+    "source": "../recu/retouche/voeux-maire.jpg",
+    "role": "galerie",
+    "alt": "Vœux du maire dans une salle des fêtes, sonorisation et estrade",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0d583af2ecd32aed",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      930
+    ],
+    "mobile": null,
+    "cadrage": "52% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 98.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 108,
+      "width": 930,
+      "height": 620,
+      "source": [
+        930,
+        747
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "930 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "voeux-maire-640.webp",
+      "voeux-maire-930.webp"
+    ],
+    "poids": {
+      "voeux-maire-640.webp": 27354,
+      "voeux-maire-930.webp": 48302
+    },
+    "media": "c.media({ nom: 'voeux-maire', alt: \"Vœux du maire dans une salle des fêtes, sonorisation et estrade\", cadrage: '52% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "stand-salon": {
+    "nom": "stand-salon",
+    "source": "../recu/retouche/stand-salon.jpg",
+    "role": "galerie",
+    "alt": "Flûte de champagne sur le stand SO Events d'un salon du mariage, lumière violette",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "721f7a24da635b89",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.7,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 193,
+      "width": 1125,
+      "height": 1406,
+      "source": [
+        1125,
+        1600
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1125 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "stand-salon-640.webp",
+      "stand-salon-1000.webp"
+    ],
+    "poids": {
+      "stand-salon-640.webp": 34708,
+      "stand-salon-1000.webp": 65064
+    },
+    "media": "c.media({ nom: 'stand-salon', alt: \"Flûte de champagne sur le stand SO Events d'un salon du mariage, lumière violette\", cadrage: '55% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "scene-lumiere": {
+    "nom": "scene-lumiere",
+    "source": "../recu/retouche/scene-lumiere.jpg",
+    "role": "galerie",
+    "alt": "Scène sous portique lumineux, faisceaux blancs dans la brume",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "07cd2fc6da5184cd",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      843
+    ],
+    "mobile": null,
+    "cadrage": "51% 37%",
+    "sujet": {
+      "x": 3.1,
+      "y": 4.5,
+      "l": 96.9,
+      "h": 73.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 843,
+      "height": 562,
+      "source": [
+        843,
+        592
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "843 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "scene-lumiere-640.webp",
+      "scene-lumiere-843.webp"
+    ],
+    "poids": {
+      "scene-lumiere-640.webp": 24016,
+      "scene-lumiere-843.webp": 38432
+    },
+    "media": "c.media({ nom: 'scene-lumiere', alt: \"Scène sous portique lumineux, faisceaux blancs dans la brume\", cadrage: '51% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "ouverture-mariages": {
+    "nom": "ouverture-mariages",
+    "source": "../recu/retouche/pyramide.jpg",
+    "role": "ouverture",
+    "alt": "Pyramide de coupes de champagne éclairée en cyan devant la cabine DJ, à la Ferme des Jallots",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "64d81f1cb715a886",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 59%"
+    },
+    "cadrage": "42% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.9,
+      "l": 100,
+      "h": 95.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 18,
+      "width": 1734,
+      "height": 743,
+      "source": [
+        1734,
+        974
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1734 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-mariages-640.webp",
+      "ouverture-mariages-1280.webp",
+      "ouverture-mariages-1920.webp",
+      "ouverture-mariages-mobile-640.webp",
+      "ouverture-mariages-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-mariages-640.webp": 36122,
+      "ouverture-mariages-1280.webp": 115284,
+      "ouverture-mariages-1920.webp": 198136,
+      "ouverture-mariages-mobile-640.webp": 122966,
+      "ouverture-mariages-mobile-1080.webp": 237064
+    },
+    "media": "c.media({ nom: 'ouverture-mariages', alt: \"Pyramide de coupes de champagne éclairée en cyan devant la cabine DJ, à la Ferme des Jallots\", cadrage: '42% 50%', cadrageMobile: '51% 59%', sizes: '100vw', priorite: true })"
+  }
+}

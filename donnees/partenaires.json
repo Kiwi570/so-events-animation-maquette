@@ -1,0 +1,10 @@
+[
+  { "nom": "Blanche de Castille", "type": "Lieu de réception et restauration", "ville": "Dourdan", "dep": "91", "lon": 2.022, "lat": 48.538 },
+  { "nom": "Rambouillet Réception", "type": "Traiteur et lieu de réception", "ville": "Orphin", "dep": "78", "lon": 1.783, "lat": 48.580 },
+  { "nom": "Les écuries du Moulin XII", "type": "Lieu de réception et restauration", "ville": "Sainte-Gemme-Moronval", "dep": "28", "lon": 1.398, "lat": 48.716 },
+  { "nom": "Les Salons de la Tourelle", "type": "Lieu de réception et restauration", "ville": "Maisons-Alfort", "dep": "94", "lon": 2.438, "lat": 48.805 },
+  { "nom": "Elysée Mariage", "type": "Lieu de réception et restauration", "ville": "Mitry-Mory", "dep": "77", "lon": 2.617, "lat": 48.983 },
+  { "nom": "Studio Ludomorand", "type": "Photographe, studio photo", "ville": "La Norville", "dep": "91", "lon": 2.264, "lat": 48.582 },
+  { "nom": "Anart'is Photographies", "type": "Photographe", "ville": "Nogent-le-Phaye", "dep": "28", "lon": 1.578, "lat": 48.444 },
+  { "nom": "Eclat Floral", "type": "Créations florales", "ville": "Guillerval", "dep": "91", "lon": 2.097, "lat": 48.367 }
+]

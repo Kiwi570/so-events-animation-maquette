@@ -1,0 +1,1285 @@
+{
+  "dossier": "/home/claude/so-events-animation-maquette/recu/retouche",
+  "date": "2026-11-26T14:11:11.254Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "cabine-dj.jpg",
+      "nom": "cabine-dj",
+      "drapeau": null,
+      "largeur": 1480,
+      "hauteur": 1025,
+      "ratio": "1.44",
+      "ratio_valeur": 1.444,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 245226,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        50
+      ],
+      "cadrage_css": "61% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 30.5,
+        "bruit": 0.55,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "42cac991982cacac",
+      "drapeaux": []
+    },
+    {
+      "fichier": "dj-mariage.jpg",
+      "nom": "dj-mariage",
+      "drapeau": null,
+      "largeur": 972,
+      "hauteur": 648,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 107223,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 13.6,
+        "l": 78.1,
+        "h": 59.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        44
+      ],
+      "cadrage_css": "54% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 16.5,
+        "bruit": 0.53,
+        "compression": 1.34,
+        "faible": true,
+        "raisons": [
+          "972 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "fcecf898d8b83858",
+      "drapeaux": [
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "foule.jpg",
+      "nom": "foule",
+      "drapeau": null,
+      "largeur": 950,
+      "hauteur": 712,
+      "ratio": "4:3",
+      "ratio_valeur": 1.334,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 210577,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 93.8,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        52
+      ],
+      "cadrage_css": "56% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        }
+      ],
+      "qualite": {
+        "nettete": 78,
+        "bruit": 1.24,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "950 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "e1d6edadade4e4e4",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "grande-salle.jpg",
+      "nom": "grande-salle",
+      "drapeau": null,
+      "largeur": 1380,
+      "hauteur": 1000,
+      "ratio": "1.38",
+      "ratio_valeur": 1.38,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 332240,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 8.3,
+        "l": 100,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        62
+      ],
+      "cadrage_css": "62% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 26.1,
+        "bruit": 0.75,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "66fffcfaaa0a928d",
+      "drapeaux": []
+    },
+    {
+      "fichier": "karaoke.jpg",
+      "nom": "karaoke",
+      "drapeau": null,
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 526225,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 9.4,
+        "l": 100,
+        "h": 65.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        49
+      ],
+      "cadrage_css": "45% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 9.9,
+        "bruit": 0.53,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f1f34d181a8e2713",
+      "drapeaux": []
+    },
+    {
+      "fichier": "nouvel-an.jpg",
+      "nom": "nouvel-an",
+      "drapeau": null,
+      "largeur": 1350,
+      "hauteur": 1125,
+      "ratio": "1.2",
+      "ratio_valeur": 1.2,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 301559,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 0,
+        "l": 75,
+        "h": 96.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        23
+      ],
+      "cadrage_css": "69% 23%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 28.2,
+        "bruit": 0.65,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "f4a6b4b595c5cdcd",
+      "drapeaux": []
+    },
+    {
+      "fichier": "photobooth.jpg",
+      "nom": "photobooth",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 880,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 380057,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        42
+      ],
+      "cadrage_css": "47% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "clair",
+          "recouvre_sujet": 0.87
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 56.5,
+        "bruit": 1.38,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b2a2a2aa253931b2",
+      "drapeaux": []
+    },
+    {
+      "fichier": "piste-jallots.jpg",
+      "nom": "piste-jallots",
+      "drapeau": null,
+      "largeur": 1460,
+      "hauteur": 1355,
+      "ratio": "1.08",
+      "ratio_valeur": 1.077,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 440804,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16.7,
+        "l": 100,
+        "h": 60,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        38
+      ],
+      "cadrage_css": "51% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 18.8,
+        "bruit": 0.8,
+        "compression": 0.92,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c6c4d4cdcdc5e5c5",
+      "drapeaux": []
+    },
+    {
+      "fichier": "piste-soiree.jpg",
+      "nom": "piste-soiree",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 1012,
+      "ratio": "4:3",
+      "ratio_valeur": 1.304,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 226844,
+      "transparence": false,
+      "sujet": {
+        "x": 62.5,
+        "y": 16,
+        "l": 34.4,
+        "h": 80,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        76,
+        49
+      ],
+      "cadrage_css": "76% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 12.8,
+        "bruit": 0.54,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "78fe8c9c3c3d3c24",
+      "drapeaux": [
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "pyramide-eteinte.jpg",
+      "nom": "pyramide-eteinte",
+      "drapeau": null,
+      "largeur": 1734,
+      "hauteur": 974,
+      "ratio": "16:9",
+      "ratio_valeur": 1.78,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 289348,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 11.1,
+        "l": 96.9,
+        "h": 83.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        47
+      ],
+      "cadrage_css": "53% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.77
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.81
+        }
+      ],
+      "qualite": {
+        "nettete": 23.3,
+        "bruit": 1.17,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "7979f9fdfbf7a3a1",
+      "drapeaux": []
+    },
+    {
+      "fichier": "pyramide-portrait-eteinte.jpg",
+      "nom": "pyramide-portrait-eteinte",
+      "drapeau": null,
+      "largeur": 960,
+      "hauteur": 974,
+      "ratio": "1:1",
+      "ratio_valeur": 0.986,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 191325,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 12.5,
+        "l": 90.6,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        64
+      ],
+      "cadrage_css": "63% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "gauche",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 21.4,
+        "bruit": 1.11,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "fbf3fbcbcb9a9a98",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pyramide-portrait.jpg",
+      "nom": "pyramide-portrait",
+      "drapeau": null,
+      "largeur": 960,
+      "hauteur": 974,
+      "ratio": "1:1",
+      "ratio_valeur": 0.986,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 414606,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 6.3,
+        "l": 90.6,
+        "h": 93.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        59
+      ],
+      "cadrage_css": "60% 59%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.79
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.91
+        }
+      ],
+      "qualite": {
+        "nettete": 58.2,
+        "bruit": 1.98,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "960 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "faf7fbcbcbda9a98",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "pyramide.jpg",
+      "nom": "pyramide",
+      "drapeau": null,
+      "largeur": 1734,
+      "hauteur": 974,
+      "ratio": "16:9",
+      "ratio_valeur": 1.78,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 630712,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 5.6,
+        "l": 100,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        50
+      ],
+      "cadrage_css": "49% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.94
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 64.8,
+        "bruit": 1.99,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "fb79e9f9fbf7a7a7",
+      "drapeaux": []
+    },
+    {
+      "fichier": "salle-bleue.jpg",
+      "nom": "salle-bleue",
+      "drapeau": null,
+      "largeur": 1580,
+      "hauteur": 1067,
+      "ratio": "3:2",
+      "ratio_valeur": 1.481,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 420291,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 27.3,
+        "l": 96.9,
+        "h": 68.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        63
+      ],
+      "cadrage_css": "45% 63%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.61,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "bas",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 42.5,
+        "bruit": 0.86,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a2e0949cdce2c283",
+      "drapeaux": []
+    },
+    {
+      "fichier": "salle-magenta.jpg",
+      "nom": "salle-magenta",
+      "drapeau": null,
+      "largeur": 1310,
+      "hauteur": 1125,
+      "ratio": "1.16",
+      "ratio_valeur": 1.164,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 254844,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.6,
+        "l": 96.9,
+        "h": 75,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        30
+      ],
+      "cadrage_css": "41% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.69
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 24.8,
+        "bruit": 0.57,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0c989a5a66d0d863",
+      "drapeaux": []
+    },
+    {
+      "fichier": "salle-rouge.jpg",
+      "nom": "salle-rouge",
+      "drapeau": null,
+      "largeur": 1320,
+      "hauteur": 1069,
+      "ratio": "5:4",
+      "ratio_valeur": 1.235,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 265398,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 7.7,
+        "l": 81.3,
+        "h": 53.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        30
+      ],
+      "cadrage_css": "50% 30%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 28.7,
+        "bruit": 0.58,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c3e6e4e4c47266c6",
+      "drapeaux": [
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "salon-dj.jpg",
+      "nom": "salon-dj",
+      "drapeau": null,
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 517737,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        50
+      ],
+      "cadrage_css": "59% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 61.1,
+        "bruit": 0.83,
+        "compression": 1.09,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "36d6cccd3f5b9e1e",
+      "drapeaux": []
+    },
+    {
+      "fichier": "scene-lumiere.jpg",
+      "nom": "scene-lumiere",
+      "drapeau": null,
+      "largeur": 843,
+      "hauteur": 592,
+      "ratio": "1.42",
+      "ratio_valeur": 1.424,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 117583,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 4.3,
+        "l": 96.9,
+        "h": 69.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        35
+      ],
+      "cadrage_css": "51% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 26.7,
+        "bruit": 0.78,
+        "compression": 1.15,
+        "faible": true,
+        "raisons": [
+          "843 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "307a5b5b5919f9f0",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "stand-salon.jpg",
+      "nom": "stand-salon",
+      "drapeau": null,
+      "largeur": 1125,
+      "hauteur": 1600,
+      "ratio": "0.7",
+      "ratio_valeur": 0.703,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 283266,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.7,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        56
+      ],
+      "cadrage_css": "55% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.55,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1125 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c74622626e364809",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "voeux-maire.jpg",
+      "nom": "voeux-maire",
+      "drapeau": null,
+      "largeur": 930,
+      "hauteur": 747,
+      "ratio": "5:4",
+      "ratio_valeur": 1.245,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 167541,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.8,
+        "l": 100,
+        "h": 92.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        56
+      ],
+      "cadrage_css": "52% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.92
+        }
+      ],
+      "qualite": {
+        "nettete": 40,
+        "bruit": 0.95,
+        "compression": 1.09,
+        "faible": true,
+        "raisons": [
+          "930 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "9092d259f1706eeb",
+      "drapeaux": [
+        "petite"
+      ]
+    }
+  ]
+}

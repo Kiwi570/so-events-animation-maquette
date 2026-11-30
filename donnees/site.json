@@ -1,0 +1,15 @@
+{
+  "nom": "SO Events Animation",
+  "adresse": "https://so-events-animation-maquette.vercel.app",
+  "siteActuel": "www.so-events-animation.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "prestations", "mariages", "realisations", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "devis" },
+  "couleurs": { "fond": "#F8F4EF", "texte": "#1B1424", "voile": "#17111F", "theme": "#17111F", "ouverture": "#17111F", "menu": "#F8F4EF" },
+  "formeVoile": "rideau",
+  "contact": { "telephone": "06 33 35 65 45", "telephoneLien": "+33633356545", "email": "info@soevents.fr", "adresse": "91410 Dourdan, Essonne", "facebook": "https://www.facebook.com/soeventsanimation" },
+  "polices": ["/assets/fonts/playfair.woff2", "/assets/fonts/outfit.woff2"],
+  "imagePartage": "ouverture-accueil-1280.webp",
+  "curseur": false
+}

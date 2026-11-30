@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et devis · SO Events Animation</title>
+<meta name="description" content="Appelez le 06 33 35 65 45 ou faites votre demande de devis en quatre étapes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://so-events-animation-maquette.vercel.app/contact">
+<style>:root{--fond:#F8F4EF;--texte:#1B1424;--voile-fond:#17111F;--ouverture-fond:#17111F;--menu-fond:#F8F4EF}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#17111F">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SO Events Animation">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et devis · SO Events Animation">
+<meta property="og:description" content="Appelez le 06 33 35 65 45 ou faites votre demande de devis en quatre étapes.">
+<meta property="og:url" content="https://so-events-animation-maquette.vercel.app/contact">
+<meta property="og:image" content="https://so-events-animation-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter SO Events Animation">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EntertainmentBusiness","name":"SO Events Animation","description":"DJ, animation, sonorisation et mise en lumière pour les mariages, soirées privées, entreprises et collectivités, à Dourdan (Essonne).","telephone":"+33633356545","email":"info@soevents.fr","address":{"@type":"PostalAddress","postalCode":"91410","addressLocality":"Dourdan","addressRegion":"Essonne","addressCountry":"FR"},"areaServed":["Essonne","Yvelines"],"sameAs":["https://www.facebook.com/soeventsanimation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.png" alt="" width="480" height="115"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.png" alt="" width="480" height="115" data-ouverture-objet>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">DJ · Son · Lumière</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="SO Events Animation, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.png" alt="" width="480" height="115">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/prestations" class="menu-lien" data-libelle="Prestations">Prestations</a></li><li style="--i:2"><a href="/mariages" class="menu-lien" data-libelle="Mariages">Mariages</a></li><li style="--i:3"><a href="/realisations" class="menu-lien" data-libelle="Réalisations">Réalisations</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33633356545">Appeler 06 33 35 65 45</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ouv-contact theme-nuit" id="debut" aria-labelledby="titre-contact">
+  <div class="conteneur ouv-contact-grille">
+    <div>
+      <p class="surtitre ouv-sur">Contact et devis</p>
+      <h1 id="titre-contact"><span class="ligne-masque"><span class="ouv-ligne">Parlons de</span></span> <span class="ligne-masque"><span class="ouv-ligne"><em>votre date</em></span></span></h1>
+      <p class="ouv-apparait grand-numero" data-info-cle><span class="projecteur" data-effet="ouverture-contact" aria-hidden="true"></span><a href="tel:+33633356545">06 33 35 65 45</a></p>
+      <p class="ouv-apparait ouv-contact-email"><span class="visuellement-cache">E-mail : </span><span class="email-texte">info@soevents.fr</span></p>
+      <p class="ouv-apparait masque-ecran-bas">Un appel suffit souvent pour savoir si votre date est libre. Pour un devis détaillé, la demande en quatre étapes ci-dessous nous donne tout ce qu&#39;il faut.</p>
+      <p class="ouv-apparait ouv-actions"><a class="bouton" href="#devis" data-action-principale>Faire ma demande de devis</a></p>
+    </div>
+    <figure class="media ouv-contact-media" data-iris-centre data-fx="zoom" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/piste-jallots-1400.webp" srcset="/assets/images/piste-jallots-640.webp 640w, /assets/images/piste-jallots-1024.webp 1024w, /assets/images/piste-jallots-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw" alt="La piste de la Ferme des Jallots sous les faisceaux de lumière" width="1400" height="933" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+<section class="fpe devis" id="devis" data-module="formulaire-par-etapes" aria-labelledby="titre-devis">
+  <div class="fpe__cadre conteneur">
+    <div class="fpe__tete">
+      <p class="surtitre">Demande de devis</p>
+      <h2 class="fpe__h2" id="titre-devis" data-anime="lignes">Quatre étapes, <em>une seule question à la fois</em></h2>
+      <p class="fpe__intro" data-anime>Vous pouvez revenir en arrière à tout moment et tout vérifier avant l&#39;envoi.</p>
+      <p class="fpe__note">Démonstration : aucune donnée n&#39;est envoyée.</p>
+      <div class="devis-eq" aria-hidden="true" data-boucle-css data-visuel><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span><span data-effet="egaliseur"></span></div>
+    </div>
+    <div class="fpe__carton">
+      <form class="fpe__form" action="#" method="post" novalidate>
+        <div class="fpe__progression">
+          <ol class="fpe__reperes" aria-label="Progression"></ol>
+          <div class="fpe__barre" aria-hidden="true"><span></span></div>
+          <p class="fpe__etat" aria-live="polite"></p>
+        </div>
+        <fieldset class="fpe__etape" data-etape="Événement">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Quel événement préparez-vous ?</h3></legend>
+          <div class="fpe__groupe fpe__cartes" data-libelle="Événement">
+            <label class="fpe__carte"><input type="radio" name="evenement" value="mariage" required><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5.5"/><circle cx="15" cy="12" r="5.5"/><path d="M13.5 4.5l1.5-2 1.5 2"/></svg><span class="fpe__carte-titre">Un mariage</span><span class="fpe__carte-texte">Cérémonie, vin d&#39;honneur, soirée.</span></label><label class="fpe__carte"><input type="radio" name="evenement" value="anniversaire"><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 6a3 3 0 0 1-6 0z"/><path d="M12 12v7M8.5 21h7"/><path d="M17.5 4.5l2-1M18.5 7.5h2.2"/></svg><span class="fpe__carte-titre">Un anniversaire</span><span class="fpe__carte-texte">Ou une fête de famille.</span></label><label class="fpe__carte"><input type="radio" name="evenement" value="entreprise"><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M8.5 21h7"/></svg><span class="fpe__carte-titre">Une soirée d&#39;entreprise</span><span class="fpe__carte-texte">Soirée, salon, fin d&#39;année.</span></label><label class="fpe__carte"><input type="radio" name="evenement" value="collectivite"><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6"/><path d="M5 10v9M9.5 10v9M14.5 10v9M19 10v9M3 21h18"/></svg><span class="fpe__carte-titre">Une collectivité</span><span class="fpe__carte-texte">Vœux, cérémonie, fête de la commune.</span></label><label class="fpe__carte"><input type="radio" name="evenement" value="theme"><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V12"/><path d="M8 21h8"/><path d="M7 4h10l-2 8H9z"/><path d="M4 2l3 2M20 2l-3 2"/></svg><span class="fpe__carte-titre">Une soirée à thème</span><span class="fpe__carte-texte">Nouvel An, Saint-Valentin, karaoké.</span></label><label class="fpe__carte"><input type="radio" name="evenement" value="autre"><svg class="icone fpe__icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><span class="fpe__carte-titre">Autre chose</span><span class="fpe__carte-texte">Dites-nous tout à l&#39;étape suivante.</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Date et lieu">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Quand et où ?</h3></legend>
+          <div class="fpe__grille">
+            <div class="fpe__champ"><label for="dv-date">Date <i aria-hidden="true">*</i></label><input id="dv-date" name="date" type="date" required></div>
+            <div class="fpe__champ"><label for="dv-invites">Nombre d&#39;invités, environ</label><input id="dv-invites" name="invites" type="number" min="1" max="2000" inputmode="numeric"></div>
+          </div>
+          <div class="fpe__champ"><label for="dv-lieu">Lieu ou commune <i aria-hidden="true">*</i></label><input id="dv-lieu" name="lieu" required aria-describedby="dv-lieu-aide"><p class="fpe__aide" id="dv-lieu-aide">Le nom de la salle, ou au moins la commune.</p></div>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Prestations">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Qu&#39;est-ce qui vous intéresse ?</h3></legend>
+          <fieldset class="fpe__groupe" data-libelle="Prestations">
+            <legend class="visuellement-cache">Qu&#39;est-ce qui vous intéresse ?</legend>
+            <div class="fpe__puces">
+              <label class="fpe__puce"><input type="checkbox" name="prestations" value="mariage-grande-structure"><span class="fpe__choix-texte">Mariage grande structure</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="dj-petite-salle"><span class="fpe__choix-texte">Prestation DJ petite salle</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="sur-mesure"><span class="fpe__choix-texte">Prestation sur mesure</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="decoration"><span class="fpe__choix-texte">Décoration de salle</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="photobooth"><span class="fpe__choix-texte">PhotoBooth</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="soiree-a-themes"><span class="fpe__choix-texte">Soirée à thèmes</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="bar"><span class="fpe__choix-texte">Prestation Bar</span></label><label class="fpe__puce"><input type="checkbox" name="prestations" value="concert"><span class="fpe__choix-texte">Prestation Concert</span></label>
+              <label class="fpe__puce"><input type="checkbox" name="prestations" value="location"><span class="fpe__choix-texte">Location de matériel</span></label>
+            </div>
+          </fieldset>
+          <div class="fpe__champ"><label for="dv-message">Votre message</label><textarea id="dv-message" name="message" rows="4" placeholder="Le déroulé, l&#39;ambiance voulue, vos questions…"></textarea></div>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Coordonnées">
+          <legend class="fpe__legende"><h3 class="fpe__titre">Comment vous joindre ?</h3></legend>
+          <div class="fpe__grille">
+            <div class="fpe__champ"><label for="dv-prenom">Prénom <i aria-hidden="true">*</i></label><input id="dv-prenom" name="prenom" autocomplete="given-name" required></div>
+            <div class="fpe__champ"><label for="dv-nom">Nom <i aria-hidden="true">*</i></label><input id="dv-nom" name="nom" autocomplete="family-name" required></div>
+            <div class="fpe__champ"><label for="dv-email">E-mail <i aria-hidden="true">*</i></label><input id="dv-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="fpe__champ"><label for="dv-tel">Téléphone</label><input id="dv-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9 +().\-]{8,20}"></div>
+          </div>
+          <label class="fpe__case"><input type="checkbox" name="accord" value="oui" required data-libelle="Accord" data-hors-recap><span class="fpe__choix-texte">J&#39;accepte que ces informations servent uniquement à répondre à ma demande. <i aria-hidden="true">*</i></span></label>
+          <p class="fpe__aide">Les champs marqués d&#39;un astérisque sont obligatoires.</p>
+          <p class="mention-donnees">Vos données ne servent qu&#39;à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+        </fieldset>
+        <fieldset class="fpe__etape" data-etape="Récapitulatif" data-recap>
+          <legend class="fpe__legende"><h3 class="fpe__titre">Tout est juste ?</h3></legend>
+          <div class="fpe__recap"><p>Récapitulatif</p></div>
+        </fieldset>
+        <div class="fpe__nav">
+          <button class="fpe__bouton fpe__bouton--ligne" type="button" data-precedent>Retour</button>
+          <button class="fpe__bouton" type="button" data-suivant data-retour="Revenir au récapitulatif">Continuer</button>
+          <button class="fpe__bouton" type="submit">Envoyer la demande</button>
+        </div>
+      </form>
+      <div class="fpe__fin" hidden>
+        <svg class="fpe__coche" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33l8 8 16-17"/></svg>
+        <h3>Merci, votre demande est prête.</h3>
+        <p data-resume></p>
+        <p>Démonstration : rien n&#39;a été envoyé. Sur le site en ligne, la demande arriverait chez SO Events Animation, qui vous rappellerait.</p>
+        <div class="fpe__fin-actions"><button class="fpe__bouton fpe__bouton--ligne" type="button" data-recommencer>Nouvelle demande</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="joindre theme-champagne" id="joindre" aria-labelledby="titre-joindre">
+  <div class="conteneur">
+    <h2 id="titre-joindre" data-anime="lignes">Autres façons de nous joindre</h2>
+    <ul class="joindre-liste" data-anime="cascade" data-visuel>
+      <li><svg class="icone joindre-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><h3>Par téléphone</h3><p><a href="tel:+33633356545">06 33 35 65 45</a></p></li>
+      <li><svg class="icone joindre-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><h3>Par e-mail</h3><p class="email-texte">info@soevents.fr</p></li>
+      <li><svg class="icone joindre-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><h3>Sur Facebook</h3><p><a href="https://www.facebook.com/soeventsanimation" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)">facebook.com/soeventsanimation</a></p></li>
+      <li><svg class="icone joindre-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><h3>Adresse</h3><p>91410 Dourdan, Essonne</p></li>
+    </ul>
+    <p class="joindre-zone" data-anime>Nous intervenons en Essonne, dans les Yvelines et alentour, avec nos lieux partenaires jusqu&#39;en Eure-et-Loir, dans le Val-de-Marne et en Seine-et-Marne.</p>
+  </div>
+</section>
+</main>
+<footer class="pied theme-nuit" id="pied" data-masque-barre>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="SO Events Animation" width="480" height="115" loading="lazy">
+      <p>DJ · Son · Lumière</p>
+      <p>Basés à Dourdan, en Essonne</p>
+    </div>
+    <div>
+      <h2 class="pied-titre">Nous joindre</h2>
+      <p><a href="tel:+33633356545">06 33 35 65 45</a><br><span class="email-texte">info@soevents.fr</span><br>91410 Dourdan, Essonne</p>
+      <p><a href="https://www.facebook.com/soeventsanimation" target="_blank" rel="noopener" aria-label="Facebook (nouvel onglet)">Suivre sur Facebook</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <h2 class="pied-titre">Sommaire</h2>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/prestations" data-libelle="Prestations">Prestations</a></li><li><a href="/mariages" data-libelle="Mariages">Mariages</a></li><li><a href="/realisations" data-libelle="Réalisations">Réalisations</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter<br>Politique de confidentialité : à compléter</p>
+    <p>SIRET 819 863 812 00015 · APE 9329Z · RCS Évry · RC Pro MMA Entreprise<br>Maquette de démonstration : formulaires simulés, rien n&#39;est envoyé. © SO Events Animation</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33633356545">Appeler</a>
+  <a class="bouton" href="/contact#devis" data-libelle="Contact">Vérifier ma date</a>
+</div>
+</body>
+</html>

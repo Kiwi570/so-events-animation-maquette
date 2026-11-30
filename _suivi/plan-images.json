@@ -1,0 +1,366 @@
+[
+ {
+  "nom": "ouverture-accueil",
+  "source": "../recu/retouche/pyramide.jpg",
+  "source_mobile": "../recu/retouche/pyramide-portrait.jpg",
+  "role": "ouverture",
+  "page": "Accueil",
+  "emplacement": "Ouverture : la salle s'allume",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "cadrage": [
+   42,
+   45
+  ],
+  "cadrage_mobile": [
+   50,
+   45
+  ],
+  "zone_texte": "bas",
+  "beaute": 4,
+  "alt": "Pyramide de coupes de champagne éclairée en cyan, cabine DJ et projecteurs magenta à la Ferme des Jallots"
+ },
+ {
+  "nom": "ouverture-accueil-eteinte",
+  "source": "../recu/retouche/pyramide-eteinte.jpg",
+  "source_mobile": "../recu/retouche/pyramide-portrait-eteinte.jpg",
+  "role": "ouverture",
+  "page": "Accueil",
+  "emplacement": "Ouverture : la même salle, lumières éteintes (état de départ de l'intro)",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "cadrage": [
+   42,
+   45
+  ],
+  "cadrage_mobile": [
+   50,
+   45
+  ],
+  "beaute": 4,
+  "alt": ""
+ },
+ {
+  "nom": "salle-bleue",
+  "source": "../recu/retouche/salle-bleue.jpg",
+  "role": "galerie",
+  "page": "Accueil, Réalisations",
+  "emplacement": "Nuancier de lumière (bleu) et galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1500
+  ],
+  "beaute": 4,
+  "alt": "Salle de l'hôtel Blanche de Castille à Dourdan mise en lumière en bleu et cyan, tables dressées de blanc"
+ },
+ {
+  "nom": "salle-rouge",
+  "source": "../recu/retouche/salle-rouge.jpg",
+  "role": "galerie",
+  "page": "Accueil, Réalisations",
+  "emplacement": "Nuancier de lumière (rouge) et galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1320
+  ],
+  "beaute": 3,
+  "alt": "La salle de Blanche de Castille en rouge pour une soirée de Saint-Valentin, pétales sur les nappes"
+ },
+ {
+  "nom": "salle-magenta",
+  "source": "../recu/retouche/salle-magenta.jpg",
+  "role": "galerie",
+  "page": "Accueil, Réalisations",
+  "emplacement": "Nuancier de lumière (magenta) et galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1300
+  ],
+  "beaute": 4,
+  "alt": "La salle de Blanche de Castille en magenta et ambre, bougie verte sur une table ronde"
+ },
+ {
+  "nom": "grande-salle",
+  "source": "../recu/retouche/grande-salle.jpg",
+  "role": "galerie",
+  "page": "Accueil, Prestations, Réalisations",
+  "emplacement": "Carte « Mariage grande structure »",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1300
+  ],
+  "beaute": 3,
+  "alt": "Grande salle de mariage éclairée en magenta, invités sur la piste et tables rondes"
+ },
+ {
+  "nom": "cabine-dj",
+  "source": "../recu/retouche/cabine-dj.jpg",
+  "role": "galerie",
+  "page": "Accueil, Prestations, Réalisations",
+  "emplacement": "Carte « Prestation DJ petite salle »",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "beaute": 3,
+  "alt": "Le DJ de SO Events derrière sa cabine blanche éclairée en bleu, enceintes sur pieds habillés de blanc"
+ },
+ {
+  "nom": "piste-jallots",
+  "source": "../recu/retouche/piste-jallots.jpg",
+  "role": "galerie",
+  "page": "Accueil, Contact, Réalisations",
+  "emplacement": "Carte « Prestation sur mesure »",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "beaute": 3,
+  "alt": "Piste de danse de la Ferme des Jallots, murs de pierre et faisceaux de lumière, danseurs en contre-jour"
+ },
+ {
+  "nom": "nouvel-an",
+  "source": "../recu/retouche/nouvel-an.jpg",
+  "role": "galerie",
+  "page": "Accueil, Prestations, Réalisations",
+  "emplacement": "Carte « Soirée à thèmes »",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1300
+  ],
+  "beaute": 3,
+  "alt": "Soirée du Nouvel An : danseuse à coiffe de plumes et invités sur la piste couverte de confettis"
+ },
+ {
+  "nom": "piste-soiree",
+  "source": "../recu/retouche/piste-soiree.jpg",
+  "role": "galerie",
+  "page": "Réalisations",
+  "emplacement": "Galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1300
+  ],
+  "beaute": 3,
+  "alt": "Couples qui dansent sous les projecteurs magenta"
+ },
+ {
+  "nom": "salon-dj",
+  "source": "../recu/retouche/salon-dj.jpg",
+  "role": "galerie",
+  "page": "Accueil, Réalisations",
+  "emplacement": "Section équipe : stand au salon du mariage",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1600
+  ],
+  "beaute": 3,
+  "alt": "Stand SO Events au salon du mariage : cabine DJ blanche, danseuses et lumières roses"
+ },
+ {
+  "nom": "photobooth",
+  "source": "../recu/retouche/photobooth.jpg",
+  "role": "galerie",
+  "page": "Accueil, Prestations, Réalisations",
+  "emplacement": "Carte « PhotoBooth »",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1024,
+   1320
+  ],
+  "beaute": 3,
+  "alt": "Photobooth installé devant un rideau doré, tapis rouge et flash studio"
+ },
+ {
+  "nom": "voeux-maire",
+  "source": "../recu/retouche/voeux-maire.jpg",
+  "role": "galerie",
+  "page": "Réalisations",
+  "emplacement": "Galerie (collectivités)",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   930
+  ],
+  "beaute": 3,
+  "alt": "Vœux du maire dans une salle des fêtes, sonorisation et estrade"
+ },
+ {
+  "nom": "stand-salon",
+  "source": "../recu/retouche/stand-salon.jpg",
+  "role": "galerie",
+  "page": "Réalisations",
+  "emplacement": "Galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1000
+  ],
+  "beaute": 3,
+  "alt": "Flûte de champagne sur le stand SO Events d'un salon du mariage, lumière violette"
+ },
+ {
+  "nom": "scene-lumiere",
+  "source": "../recu/retouche/scene-lumiere.jpg",
+  "role": "galerie",
+  "page": "Réalisations",
+  "emplacement": "Galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   843
+  ],
+  "beaute": 3,
+  "alt": "Scène sous portique lumineux, faisceaux blancs dans la brume"
+ },
+ {
+  "nom": "ouverture-mariages",
+  "source": "../recu/retouche/pyramide.jpg",
+  "role": "ouverture",
+  "page": "Mariages",
+  "emplacement": "Ouverture : grand titre puis bandeau photo",
+  "ratio": "21:9",
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "Pyramide de coupes de champagne éclairée en cyan devant la cabine DJ, à la Ferme des Jallots",
+  "source_mobile": "../recu/retouche/pyramide-portrait.jpg",
+  "cadrage": [
+   42,
+   40
+  ]
+ },
+ {
+  "nom": "grok/mariages-salle",
+  "source": "../recu/grok/mariages-salle.png",
+  "source_mobile": "../recu/grok/mariages-salle-mobile.png",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "Image qui s'ouvre en plein écran : « Votre mariage »",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Salle de réception dressée pour un mariage, murs éclairés en magenta et cyan, boule à facettes au-dessus de la piste",
+  "consigne_scene": "Wide view of an empty wedding reception hall at night just before the guests arrive: round tables dressed with white linen, crystal glasses and low white flower centrepieces, pale walls washed in deep magenta and cyan by floor uplighters, a small mirror ball above an empty parquet dance floor in the background, light haze, nobody in the room."
+ },
+ {
+  "nom": "grok/ouverture-prestations",
+  "source": "../recu/grok/ouverture-prestations.png",
+  "role": "ouverture",
+  "page": "Prestations",
+  "emplacement": "Ouverture scindée : texte à gauche, image à droite",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "priorite": "Indispensable",
+  "beaute": 4,
+  "alt": "Cabine DJ à façade blanche éclairée de l'intérieur, enceintes sur pieds, salle en magenta",
+  "consigne_scene": "A DJ booth with a white translucent facade glowing cyan from inside, a mixing console and two turntables on top under magenta light, two speakers on white-draped tripod stands on either side, an empty parquet dance floor in front, pale walls washed in magenta, nobody."
+ },
+ {
+  "nom": "grok/presta-decoration",
+  "source": "../recu/grok/presta-decoration.png",
+  "role": "carte-service",
+  "page": "Accueil, Prestations",
+  "emplacement": "Carte « Décoration de salle »",
+  "ratio": "3:2",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Table d'honneur dressée de blanc, fleurs et bougies, tentures éclairées en magenta",
+  "consigne_scene": "A long wedding head table dressed with white linen, white flowers and candles in glass holders, white drapes behind it lit in soft magenta, a few small light specks from a mirror ball, nobody."
+ },
+ {
+  "nom": "grok/presta-bar",
+  "source": "../recu/grok/presta-bar.png",
+  "role": "carte-service",
+  "page": "Accueil, Prestations",
+  "emplacement": "Carte « Prestation Bar »",
+  "ratio": "3:2",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Bar de réception éclairé en cyan, rangées de coupes de champagne",
+  "consigne_scene": "A small elegant reception bar counter lit from underneath in cyan, rows of empty champagne coupes and stemmed glasses, bottles without any label, magenta uplight on the wall behind, nobody."
+ },
+ {
+  "nom": "grok/presta-concert",
+  "source": "../recu/grok/presta-concert.png",
+  "role": "carte-service",
+  "page": "Accueil, Prestations",
+  "emplacement": "Carte « Prestation Concert »",
+  "ratio": "3:2",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Petit groupe en contre-jour sur une estrade de salle de réception",
+  "consigne_scene": "A small live band on a low stage at the end of a reception room, seen from the back of the room: a singer, a guitarist and a drummer only as dark backlit silhouettes against magenta and amber stage light, light haze, a few guests seen from behind as dark silhouettes."
+ },
+ {
+  "nom": "grok/location-materiel",
+  "source": "../recu/grok/location-materiel.png",
+  "role": "carte-service",
+  "page": "Prestations",
+  "emplacement": "Section location de packs",
+  "ratio": "3:2",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Enceintes sur pieds, barres de LED et flight cases installés dans une salle vide",
+  "consigne_scene": "Professional sound and lighting gear neatly set up in an empty function room before an event: two speakers on tripod stands, an LED light bar, two moving-head lights and black flight cases on the floor, walls washed in magenta, nobody, tidy floor."
+ },
+ {
+  "nom": "grok/mariages-details",
+  "source": "../recu/grok/mariages-details.png",
+  "role": "galerie",
+  "page": "Mariages",
+  "emplacement": "Section accompagnement (wedding planner)",
+  "ratio": "4:5",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Détail d'une table de mariage : coupes, roses blanches et bougie, lumières magenta floues",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Detail of a wedding table: white linen, a folded napkin, crystal coupes, a small bouquet of white roses and eucalyptus, a lit candle, blurred magenta and cyan lights in the background, nobody."
+ },
+ {
+  "nom": "grok/appel-facettes",
+  "source": "../recu/grok/appel-facettes.png",
+  "role": "section-fond",
+  "page": "Toutes les pages",
+  "emplacement": "Fond de l'appel final de nuit",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "",
+  "gabarit": "texture",
+  "consigne_scene": "The dark wall of a reception room at night covered with small sharp light specks from a turning mirror ball, in magenta, cyan and white, deep shadow, abstract and calm, large empty dark area in the centre."
+ },
+ {
+  "nom": "grok/page-404",
+  "source": "../recu/grok/page-404.png",
+  "role": "404",
+  "page": "404",
+  "emplacement": "Ouverture de la page introuvable",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "priorite": "Conseillée",
+  "beaute": 4,
+  "alt": "Piste de danse vide après la fête, boule à facettes immobile et confettis",
+  "consigne_scene": "An empty parquet dance floor after the party, a mirror ball hanging still, scattered confetti and a forgotten balloon, chairs pushed back around white tables, one soft magenta uplight left on, nobody."
+ }
+]

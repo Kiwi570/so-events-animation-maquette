@@ -1,0 +1,13 @@
+.vercel
+node_modules
+_biblio
+assemblages
+.DS_Store
+recu/so-events-animation-recu
+_audit/passes/*/captures
+_audit/passes/*/films
+_audit/passes/*/comparaisons
+_audit/rapport/captures
+_audit/rapport/films
+_audit/rapport/comparaisons
+_audit/apercu/*.mp4
